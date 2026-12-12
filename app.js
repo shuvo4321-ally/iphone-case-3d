@@ -451,7 +451,7 @@ function buildPhone(L, m, col) {
     }
     g.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
     g.translate(0, 0, -TB + 0.02);
-    grp.add(new THREE.Mesh(g, new THREE.MeshBasicMaterial({ map: photoTexture(col.tex), toneMapped: false })));
+    grp.add(new THREE.Mesh(g, new THREE.MeshBasicMaterial({ map: photoTexture(col.tex + VER), toneMapped: false })));
   } else {
     const backGlass = faceGeometry(L, rrect(L.pxo + 0.6, L.pyo + 0.6, m.W - 1.2, m.H - 1.2, m.corner - 0.6, m.n, 32), [], -TB + 0.02, false);
     grp.add(new THREE.Mesh(backGlass, fin.frame === 'alu-unibody' ? frameMat : glassMaterial(fin.back, fit.back || cBack, !!fit.back)));
