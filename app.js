@@ -34,6 +34,7 @@ const rim = new THREE.DirectionalLight(0xffffff, 0.6); rim.position.set(-250, -1
 scene.add(new THREE.AmbientLight(0xffffff, 0.25));
 
 let root = new THREE.Group(); scene.add(root);
+const VER = new URL(import.meta.url).search;   // ?v=N from index.html, so data files update together with the script
 let MODELS = [], model = null, colorIdx = 0, designImg = null, designName = '';
 let caseGroup = null, phoneGroup = null, printMat = null, texCanvas = null, texture = null, layout = null;
 
@@ -507,7 +508,7 @@ function sampleDesign() {          // sample.svg (gingham print), cover-fitted t
     const img = new Image(); img.onload = () => runOn(side, () => { designImg = img; designName = 'sample'; if (curSide() === side || !compare) updateInfo(); drawTexture(); }); img.src = cv.toDataURL();
   });
   if (_sampleSrc) return draw(_sampleSrc);
-  const s = new Image(); s.onload = () => { _sampleSrc = s; draw(s); }; s.src = 'sample.svg';
+  const s = new Image(); s.onload = () => { _sampleSrc = s; draw(s); }; s.src = 'sample.svg' + VER;
 }
 
 function loadFile(f) {
@@ -657,7 +658,7 @@ function renderFrame(tick) {
 
 // ---------- UI ----------
 async function init() {
-  MODELS = await (await fetch('models.json')).json();
+  MODELS = await (await fetch('models.json' + VER)).json();
   const sel = $('model');
   const groups = {};
   for (const m of MODELS) { const g = m.id.startsWith('nothing') ? 'Nothing' : 'iPhone ' + (m.id.match(/^\d+/)?.[0] || '17'); (groups[g] ||= []).push(m); }
