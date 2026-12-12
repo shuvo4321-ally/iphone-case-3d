@@ -482,19 +482,18 @@ function drawTexture() {
   texture.needsUpdate = true;
 }
 
-function sampleDesign() {
-  const L = layout, cv = document.createElement('canvas');
-  const k = TEX_PX_PER_MM; cv.width = Math.round(L.aw * k); cv.height = Math.round(L.ah * k);
-  const c = cv.getContext('2d');
-  const g = c.createLinearGradient(0, 0, cv.width, cv.height);
-  g.addColorStop(0, '#0f5132'); g.addColorStop(0.5, '#1b8a5a'); g.addColorStop(1, '#c1121f');
-  c.fillStyle = g; c.fillRect(0, 0, cv.width, cv.height);
-  c.globalAlpha = 0.18; c.fillStyle = '#fff';
-  for (let i = -cv.height; i < cv.width; i += 70) { c.beginPath(); c.moveTo(i, 0); c.lineTo(i + 30, 0); c.lineTo(i + 30 + cv.height, cv.height); c.lineTo(i + cv.height, cv.height); c.fill(); }
-  c.globalAlpha = 1; c.fillStyle = '#fff'; c.textAlign = 'center';
-  c.font = `bold ${Math.round(18 * k)}px Arial Black, Arial, sans-serif`; c.fillText('7', cv.width / 2, cv.height * 0.62);
-  c.font = `bold ${Math.round(9 * k)}px Arial, sans-serif`; c.fillText('YOUR DESIGN', cv.width / 2, cv.height * 0.40);
-  const img = new Image(); img.onload = () => { designImg = img; designName = 'sample'; updateInfo(); drawTexture(); }; img.src = cv.toDataURL();
+let _sampleSrc = null;
+function sampleDesign() {          // sample.svg (gingham print), cover-fitted to this phone's template so its squares stay square
+  const draw = (src) => {
+    const L = layout, k = TEX_PX_PER_MM, cv = document.createElement('canvas');
+    cv.width = Math.round(L.aw * k); cv.height = Math.round(L.ah * k);
+    const c = cv.getContext('2d'), sc = Math.max(cv.width / src.naturalWidth, cv.height / src.naturalHeight);
+    const w = src.naturalWidth * sc, h = src.naturalHeight * sc;
+    c.drawImage(src, (cv.width - w) / 2, (cv.height - h) / 2, w, h);
+    const img = new Image(); img.onload = () => { designImg = img; designName = 'sample'; updateInfo(); drawTexture(); }; img.src = cv.toDataURL();
+  };
+  if (_sampleSrc) return draw(_sampleSrc);
+  const s = new Image(); s.onload = () => { _sampleSrc = s; draw(s); }; s.src = 'sample.svg';
 }
 
 function loadFile(f) {
@@ -560,6 +559,7 @@ function setModel(id) {
   const sw = $('swatches'); sw.innerHTML = '';
   model.colors.forEach((c, i) => { const b = document.createElement('button'); b.className = 'sw'; b.title = c.name; b.style.background = c.hex; b.onclick = () => setColor(i); sw.appendChild(b); });
   rebuild(); setColor(0);
+  if (designName === 'sample') sampleDesign();   // re-fit the sample to the new template size
 }
 
 function view(name) {
