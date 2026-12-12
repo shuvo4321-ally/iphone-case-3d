@@ -22,20 +22,33 @@ scene.background = new THREE.Color('#ececea');
 const pmrem = new THREE.PMREMGenerator(renderer);
 scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
 
-const camera = new THREE.PerspectiveCamera(30, 1, 1, 5000);
-const controls = new OrbitControls(camera, canvas);
-controls.enableDamping = true;
-controls.dampingFactor = 0.08;
-controls.minDistance = 40;
-controls.maxDistance = 900;
+function makeCamCtl(el) {   // one camera + orbit controls per view (compare mode has two, each turned on its own)
+  const cam = new THREE.PerspectiveCamera(30, 1, 1, 5000), ctl = new OrbitControls(cam, el);
+  ctl.enableDamping = true; ctl.dampingFactor = 0.08; ctl.minDistance = 40; ctl.maxDistance = 900;
+  return [cam, ctl];
+}
+let [camera, controls] = makeCamCtl(canvas);
 
 const key = new THREE.DirectionalLight(0xffffff, 1.2); key.position.set(150, 220, 300); scene.add(key);
 const rim = new THREE.DirectionalLight(0xffffff, 0.6); rim.position.set(-250, -100, -200); scene.add(rim);
 scene.add(new THREE.AmbientLight(0xffffff, 0.25));
 
-const root = new THREE.Group(); scene.add(root);
+let root = new THREE.Group(); scene.add(root);
 let MODELS = [], model = null, colorIdx = 0, designImg = null, designName = '';
 let caseGroup = null, phoneGroup = null, printMat = null, texCanvas = null, texture = null, layout = null;
+
+// ---------- compare mode: two independent sides; the globals above always hold the side being edited ----------
+let sides = [], active = 0, compare = false;
+function saveSide(o) { Object.assign(o, { model, colorIdx, designImg, designName, caseGroup, phoneGroup, printMat, texCanvas, texture, layout, root, camera, controls }); }
+function loadSide(o) { ({ model, colorIdx, designImg, designName, caseGroup, phoneGroup, printMat, texCanvas, texture, layout, root, camera, controls } = o); }
+const curSide = () => sides[active];
+function runOn(o, fn) {          // run fn with side o's state loaded (for image loads that finish after the user switched sides)
+  const cur = sides[active];
+  if (!o || o === cur) return fn();
+  saveSide(cur); loadSide(o); try { fn(); } finally { saveSide(o); loadSide(cur); }
+}
+const forEachSide = (fn) => compare ? sides.forEach(o => runOn(o, fn)) : fn();
+const badgeEl = () => (compare && active === 1) ? $('badgeB') : $('badge');
 
 // ---------- geometry helpers (template coords: mm, y down) ----------
 function rrect(x0, y0, w, h, E, n = 3, k = 28) {
@@ -484,24 +497,25 @@ function drawTexture() {
 
 let _sampleSrc = null;
 function sampleDesign() {          // sample.svg (gingham print), cover-fitted to this phone's template so its squares stay square
-  const draw = (src) => {
+  const side = curSide();
+  const draw = (src) => runOn(side, () => {
     const L = layout, k = TEX_PX_PER_MM, cv = document.createElement('canvas');
     cv.width = Math.round(L.aw * k); cv.height = Math.round(L.ah * k);
     const c = cv.getContext('2d'), sc = Math.max(cv.width / src.naturalWidth, cv.height / src.naturalHeight);
     const w = src.naturalWidth * sc, h = src.naturalHeight * sc;
     c.drawImage(src, (cv.width - w) / 2, (cv.height - h) / 2, w, h);
-    const img = new Image(); img.onload = () => { designImg = img; designName = 'sample'; updateInfo(); drawTexture(); }; img.src = cv.toDataURL();
-  };
+    const img = new Image(); img.onload = () => runOn(side, () => { designImg = img; designName = 'sample'; if (curSide() === side || !compare) updateInfo(); drawTexture(); }); img.src = cv.toDataURL();
+  });
   if (_sampleSrc) return draw(_sampleSrc);
   const s = new Image(); s.onload = () => { _sampleSrc = s; draw(s); }; s.src = 'sample.svg';
 }
 
 function loadFile(f) {
-  const url = URL.createObjectURL(f);
+  const url = URL.createObjectURL(f), side = curSide();
   const img = new Image();
-  img.onload = () => {
-    designImg = img; designName = f.name; updateInfo(img); drawTexture();
-  };
+  img.onload = () => runOn(side, () => {
+    designImg = img; designName = f.name; designImg._file = true; if (curSide() === side || !compare) updateInfo(img); drawTexture();
+  });
   img.onerror = () => { $('fileInfo').innerHTML = '<span class="warn">Could not read that file. For SVG, export with width/height set (e.g. in mm).</span>'; };
   img.src = url;
 }
@@ -541,7 +555,7 @@ function rebuild() {
   // centre the assembly on the case centre
   root.position.set(-(layout.mx + layout.cw / 2 - layout.aw / 2), (layout.my + layout.ch / 2 - layout.ah / 2), layout.Hc / 2);
   drawTexture(); updateInfo(designImg && designName !== 'sample' ? designImg : null);
-  $('badge').textContent = `${model.name} · ${model.colors[colorIdx].name}`;
+  badgeEl().textContent = `${model.name} · ${model.colors[colorIdx].name}`;
 }
 function disposeTree(o) { o.traverse(x => { if (x.geometry) x.geometry.dispose(); if (x.material && x.material !== printMat) x.material.dispose?.(); }); }
 
@@ -551,13 +565,54 @@ function setColor(i) {
   $('colorName').textContent = model.colors[i].name;
   if (phoneGroup) { root.remove(phoneGroup); disposeTree(phoneGroup); }
   phoneGroup = buildPhone(layout, model, model.colors[i]); phoneGroup.visible = $('showPhone').checked; root.add(phoneGroup);
-  $('badge').textContent = `${model.name} · ${model.colors[i].name}`;
+  badgeEl().textContent = `${model.name} · ${model.colors[i].name}`;
+}
+
+function renderSwatches() {
+  const sw = $('swatches'); sw.innerHTML = '';
+  model.colors.forEach((c, i) => { const b = document.createElement('button'); b.className = 'sw'; b.title = c.name; b.style.background = c.hex; b.onclick = () => setColor(i); sw.appendChild(b); });
+  [...sw.children].forEach((b, j) => b.classList.toggle('on', j === colorIdx));
+  $('colorName').textContent = model.colors[colorIdx].name;
+}
+
+function setActive(i) {          // pick which side the sidebar edits
+  if (!compare || i === active) return;
+  saveSide(sides[active]); active = i; loadSide(sides[i]);
+  syncSideUI();
+}
+function syncSideUI() {          // sidebar + highlight follow the side being edited
+  const i = active;
+  $('model').value = model.id; renderSwatches();
+  updateInfo(designImg && designImg._file ? designImg : null);
+  document.querySelectorAll('[data-side]').forEach(b => b.classList.toggle('on', +b.dataset.side === i));
+  $('frameA').classList.toggle('on', i === 0); $('frameB').classList.toggle('on', i === 1);
+  $('badge').classList.toggle('on', i === 0); $('badgeB').classList.toggle('on', i === 1);
+}
+
+function setCompare(on) {
+  if (on === compare) return;
+  if (on) {
+    sides = [{}]; saveSide(sides[0]);
+    const [cam, ctl] = makeCamCtl($('paneB'));
+    cam.position.copy(camera.position); ctl.target.copy(controls.target); ctl.update();
+    const b = { model, colorIdx, designImg, designName, caseGroup: null, phoneGroup: null, printMat: null, texCanvas: null, texture: null, layout: null, root: new THREE.Group(), camera: cam, controls: ctl };
+    scene.add(b.root); sides.push(b);
+    compare = true; document.body.classList.add('compare'); $('compareBtn').classList.add('primary'); $('compareBtn').textContent = 'Exit compare';
+    active = 1; loadSide(b);
+    rebuild(); setColor((colorIdx + 1) % model.colors.length);   // start the right side on the next colour so the difference shows
+    syncSideUI(); resize();
+  } else {
+    setActive(0);
+    const b = sides[1]; scene.remove(b.root); disposeTree(b.root); b.printMat?.dispose(); b.texture?.dispose(); b.controls.dispose();
+    sides = []; compare = false; root.visible = true;
+    document.body.classList.remove('compare'); $('compareBtn').classList.remove('primary'); $('compareBtn').textContent = 'Compare side by side';
+    $('badge').classList.remove('on'); resize();
+  }
 }
 
 function setModel(id) {
   model = MODELS.find(m => m.id === id); colorIdx = 0;
-  const sw = $('swatches'); sw.innerHTML = '';
-  model.colors.forEach((c, i) => { const b = document.createElement('button'); b.className = 'sw'; b.title = c.name; b.style.background = c.hex; b.onclick = () => setColor(i); sw.appendChild(b); });
+  renderSwatches();
   rebuild(); setColor(0);
   if (designName === 'sample') sampleDesign();   // re-fit the sample to the new template size
 }
@@ -576,11 +631,29 @@ function view(name) {
 
 function resize() {
   const r = canvas.parentElement.getBoundingClientRect();
-  renderer.setSize(r.width, r.height, false); camera.aspect = r.width / r.height; camera.updateProjectionMatrix();
+  renderer.setSize(r.width, r.height, false); camera.aspect = (compare ? r.width / 2 : r.width) / r.height; camera.updateProjectionMatrix();
 }
 window.addEventListener('resize', resize);
 
-function loop() { controls.autoRotate = $('spin').checked; controls.autoRotateSpeed = 2.2; controls.update(); renderer.render(scene, camera); requestAnimationFrame(loop); }
+function loop() { renderFrame(true); requestAnimationFrame(loop); }
+function renderFrame(tick) {
+  const spin = $('spin').checked;
+  if (!compare) {
+    controls.autoRotate = spin; controls.autoRotateSpeed = 2.2; controls.update(); renderer.render(scene, camera);
+  } else {
+    const r = canvas.getBoundingClientRect(), w = r.width / 2;
+    renderer.setScissorTest(true);
+    sides.forEach((o, i) => {
+      sides.forEach(x => { x.root.visible = x === o; });
+      o.controls.autoRotate = spin; o.controls.autoRotateSpeed = 2.2; o.controls.update();
+      o.camera.aspect = w / r.height; o.camera.updateProjectionMatrix();
+      renderer.setViewport(i * w, 0, w, r.height); renderer.setScissor(i * w, 0, w, r.height);
+      renderer.render(scene, o.camera);
+    });
+    sides.forEach(x => { x.root.visible = true; });
+    renderer.setScissorTest(false); renderer.setViewport(0, 0, r.width, r.height);
+  }
+}
 
 // ---------- UI ----------
 async function init() {
@@ -598,19 +671,28 @@ async function init() {
   $('file').onchange = (e) => { const f = e.target.files[0]; if (f) loadFile(f); e.target.value = ''; };
   $('sample').onclick = sampleDesign;
   $('clear').onclick = () => { designImg = null; designName = ''; updateInfo(); drawTexture(); };
-  $('guides').onchange = drawTexture;
-  $('showPhone').onchange = () => { if (phoneGroup) phoneGroup.visible = $('showPhone').checked; };
+  $('guides').onchange = () => forEachSide(drawTexture);
+  $('showPhone').onchange = () => forEachSide(() => { if (phoneGroup) phoneGroup.visible = $('showPhone').checked; });
+  $('compareBtn').onclick = () => setCompare(!compare);
+  document.querySelectorAll('[data-side]').forEach(b => b.onclick = () => setActive(+b.dataset.side));
+  canvas.addEventListener('pointerdown', () => setActive(0));
+  $('paneB').addEventListener('pointerdown', () => setActive(1));
   document.querySelectorAll('[data-view]').forEach(b => b.onclick = () => view(b.dataset.view));
   $('dlTemplate').onclick = () => {
     const blob = new Blob([templateSVG()], { type: 'image/svg+xml' });
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `${model.name.replace(/[^\w()]+/g, '_')}_3D_${layout.aw}x${layout.ah}mm_template.svg`; a.click();
   };
-  $('shot').onclick = () => { renderer.render(scene, camera); const a = document.createElement('a'); a.href = canvas.toDataURL('image/png'); a.download = `${model.name.replace(/[^\w()]+/g, '_')}_case_preview.png`; a.click(); };
+  $('shot').onclick = () => {   // in compare mode the picture holds both cases, as on screen
+    if (compare) saveSide(sides[active]);
+    renderFrame(); const a = document.createElement('a'); a.href = canvas.toDataURL('image/png');
+    const nm = m => m.name.replace(/[^\w()]+/g, '_');
+    a.download = compare ? `${nm(sides[0].model)}_vs_${nm(sides[1].model)}_compare.png` : `${nm(model)}_case_preview.png`; a.click();
+  };
   // drag & drop
   const main = canvas.parentElement;
   main.addEventListener('dragover', e => { e.preventDefault(); });
-  main.addEventListener('drop', e => { e.preventDefault(); const f = e.dataTransfer.files[0]; if (f) loadFile(f); });
-  resize(); setModel('17-pro-max'); sampleDesign(); view('angle'); loop();
+  main.addEventListener('drop', e => { e.preventDefault(); const f = e.dataTransfer.files[0]; if (!f) return; if (compare) { const r = main.getBoundingClientRect(); setActive(e.clientX - r.left > r.width / 2 ? 1 : 0); } loadFile(f); });
+  resize(); setModel('17-pro-max'); sampleDesign(); view('angle'); sides = [{}]; saveSide(sides[0]); loop();
 }
 init();
 

@@ -34,7 +34,22 @@
   main { position:relative; overflow:hidden; }
   canvas#view { display:block; width:100%; height:100%; touch-action:none; }
   #hint { position:absolute; left:50%; bottom:14px; transform:translateX(-50%); font-size:12.5px; color:var(--muted); background:rgba(255,255,255,.8); padding:6px 12px; border-radius:20px; pointer-events:none; }
-  #badge { position:absolute; left:16px; top:14px; font-size:13px; background:rgba(255,255,255,.85); padding:6px 10px; border-radius:10px; }
+  #badge, #badgeB { position:absolute; left:16px; top:14px; font-size:13px; background:rgba(255,255,255,.85); padding:6px 10px; border-radius:10px; }
+  /* compare mode: two cases side by side, each with its own phone, colour and design */
+  #paneB { position:absolute; top:0; right:0; width:50%; height:100%; display:none; touch-action:none; }
+  .frame { position:absolute; top:0; bottom:0; width:50%; display:none; pointer-events:none; box-shadow: inset 0 0 0 2px transparent; transition: box-shadow .15s; }
+  #frameA { left:0; } #frameB { right:0; }
+  .frame.on { box-shadow: inset 0 0 0 2px var(--accent); }
+  #badgeB { left: calc(50% + 16px); display:none; }
+  #badge.on, #badgeB.on { background: var(--accent); color:#fff; }
+  #divider { position:absolute; left:50%; top:0; bottom:0; width:1px; background:#d4d4d0; display:none; pointer-events:none; }
+  body.compare #badge, body.compare #badgeB { max-width: calc(50% - 28px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  body.compare #paneB, body.compare .frame, body.compare #badgeB, body.compare #divider { display:block; }
+  #sidePick { display:none; margin: 4px 0 6px; }
+  body.compare #sidePick { display:flex; }
+  #sidePick .btn.on { background: var(--accent); border-color: var(--accent); color:#fff; }
+  .sidenote { font-size:12px; color:var(--muted); margin:0 0 10px; display:none; }
+  body.compare .sidenote { display:block; }
   @media (max-width: 760px) { #app { grid-template-columns: 1fr; grid-template-rows: auto 60vh; } aside { border-right:none; border-bottom:1px solid var(--line); } }
 </style>
 <script type="importmap">
@@ -49,6 +64,9 @@
   <aside>
     <h1>3D Sublimation Case Preview</h1>
     <p class="sub">Pick a phone and colour, upload your print design, then drag to rotate. The design wraps over the case sides exactly like the 3D sublimation print.</p>
+
+    <div class="row" id="sidePick"><button class="btn on" data-side="0">Edit left case</button><button class="btn" data-side="1">Edit right case</button></div>
+    <p class="sidenote">Compare mode: each side has its own phone, colour and design. Click a case, or use the buttons above, to choose which one you are editing.</p>
 
     <label class="h" for="model">Phone model</label>
     <select id="model"></select>
@@ -77,6 +95,9 @@
       <button class="btn" data-view="angle">3/4</button>
       <button class="btn" data-view="camera">Camera</button>
     </div>
+    <div class="row" style="margin-top:8px">
+      <button class="btn" id="compareBtn">Compare side by side</button>
+    </div>
     <label class="check"><input type="checkbox" id="spin"> Auto-rotate</label>
     <label class="check"><input type="checkbox" id="guides"> Show print guides on case</label>
     <label class="check"><input type="checkbox" id="showPhone" checked> Show phone inside</label>
@@ -87,7 +108,11 @@
   </aside>
   <main>
     <canvas id="view"></canvas>
+    <div id="paneB"></div>
+    <div id="divider"></div>
+    <div class="frame" id="frameA"></div><div class="frame" id="frameB"></div>
     <div id="badge"></div>
+    <div id="badgeB"></div>
     <div id="hint">Drag to rotate · scroll / pinch to zoom · right-drag to move</div>
   </main>
 </div>
