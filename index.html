@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D Sublimation Case Preview</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='8' y='2' width='16' height='28' rx='5' fill='%23222'/%3E%3Crect x='10' y='4' width='6' height='6' rx='2' fill='%23888'/%3E%3C/svg%3E">
+<style>
+  :root { --bg:#f3f3f1; --panel:#ffffff; --ink:#1d1d1f; --muted:#6e6e73; --line:#e3e3e0; --accent:#0a66ff; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); }
+  #app { display:grid; grid-template-columns: 320px 1fr; height:100%; }
+  aside { background:var(--panel); border-right:1px solid var(--line); padding:18px 18px 24px; overflow-y:auto; }
+  h1 { font-size:17px; margin:0 0 2px; }
+  .sub { color:var(--muted); font-size:12.5px; margin:0 0 16px; line-height:1.4; }
+  label.h { display:block; font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); margin:16px 0 6px; }
+  select, button, .file { font:inherit; font-size:14px; }
+  select { width:100%; padding:9px 10px; border:1px solid var(--line); border-radius:10px; background:#fafafa; }
+  .swatches { display:flex; flex-wrap:wrap; gap:8px; }
+  .sw { width:30px; height:30px; border-radius:50%; border:2px solid #fff; box-shadow:0 0 0 1px #c9c9c6; cursor:pointer; padding:0; }
+  .sw.on { box-shadow:0 0 0 2px var(--accent); }
+  #colorName { font-size:13px; color:var(--muted); margin-top:6px; min-height:18px; }
+  .file { display:flex; align-items:center; justify-content:center; gap:8px; width:100%; padding:11px; border:1.5px dashed #b9b9b5; border-radius:12px; cursor:pointer; background:#fafaf8; }
+  .file:hover { border-color:var(--accent); }
+  .file input { display:none; }
+  .info { font-size:12.5px; color:var(--muted); margin-top:8px; line-height:1.45; }
+  .info b { color:var(--ink); }
+  .warn { color:#b25b00; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; }
+  .btn { flex:1 1 auto; padding:8px 10px; border:1px solid var(--line); border-radius:10px; background:#fff; cursor:pointer; }
+  .btn:hover { border-color:#bdbdb9; }
+  .btn.primary { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .check { display:flex; align-items:center; gap:8px; font-size:14px; margin:6px 0; }
+  main { position:relative; overflow:hidden; }
+  canvas#view { display:block; width:100%; height:100%; touch-action:none; }
+  #hint { position:absolute; left:50%; bottom:14px; transform:translateX(-50%); font-size:12.5px; color:var(--muted); background:rgba(255,255,255,.8); padding:6px 12px; border-radius:20px; pointer-events:none; }
+  #badge { position:absolute; left:16px; top:14px; font-size:13px; background:rgba(255,255,255,.85); padding:6px 10px; border-radius:10px; }
+  @media (max-width: 760px) { #app { grid-template-columns: 1fr; grid-template-rows: auto 60vh; } aside { border-right:none; border-bottom:1px solid var(--line); } }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="app">
+  <aside>
+    <h1>3D Sublimation Case Preview</h1>
+    <p class="sub">Pick a phone and colour, upload your print design, then drag to rotate. The design wraps over the case sides exactly like the 3D sublimation print.</p>
+
+    <label class="h" for="model">Phone model</label>
+    <select id="model"></select>
+
+    <label class="h">Phone colour</label>
+    <div class="swatches" id="swatches"></div>
+    <div id="colorName"></div>
+
+    <label class="h">Your design</label>
+    <label class="file"><input type="file" id="file" accept=".svg,image/svg+xml,image/png,image/jpeg,image/webp"><span>Upload SVG / PNG / JPG</span></label>
+    <div class="info" id="sizeInfo"></div>
+    <div class="info" id="fileInfo"></div>
+    <div class="row" style="margin-top:10px">
+      <button class="btn" id="sample">Sample design</button>
+      <button class="btn" id="clear">Blank case</button>
+    </div>
+    <div class="row" style="margin-top:8px">
+      <button class="btn" id="dlTemplate">Download blank template (SVG)</button>
+    </div>
+
+    <label class="h">View</label>
+    <div class="row">
+      <button class="btn" data-view="back">Back</button>
+      <button class="btn" data-view="front">Front</button>
+      <button class="btn" data-view="side">Side</button>
+      <button class="btn" data-view="angle">3/4</button>
+      <button class="btn" data-view="camera">Camera</button>
+    </div>
+    <label class="check"><input type="checkbox" id="spin"> Auto-rotate</label>
+    <label class="check"><input type="checkbox" id="guides"> Show print guides on case</label>
+    <label class="check"><input type="checkbox" id="showPhone" checked> Show phone inside</label>
+    <div class="row" style="margin-top:8px">
+      <button class="btn primary" id="shot">Save picture (PNG)</button>
+    </div>
+    <p class="info" style="margin-top:18px">Case: glossy white 3D sublimation shell with black inner layer. Sizes follow the seller's print templates; camera and corner shapes follow Apple's drawings (Nothing: measured from official photos, about ±0.5 mm).</p>
+  </aside>
+  <main>
+    <canvas id="view"></canvas>
+    <div id="badge"></div>
+    <div id="hint">Drag to rotate · scroll / pinch to zoom · right-drag to move</div>
+  </main>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

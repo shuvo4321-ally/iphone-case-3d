@@ -1,0 +1,6214 @@
+[
+ {
+  "id": "11",
+  "name": "iPhone 11",
+  "W": 75.7,
+  "H": 150.9,
+  "D": 8.3,
+  "corner": 16.36,
+  "n": 3.0,
+  "area": [
+   102,
+   172
+  ],
+  "case": [
+   79.42,
+   153.42
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 3.8450000000000006,
+   "y": 3.4000000000000004,
+   "w": 28.8,
+   "h": 31.99,
+   "r": 8.064000000000002
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 12.48,
+    "y": 12.48,
+    "d": 12.1
+   },
+   {
+    "type": "lens",
+    "x": 12.48,
+    "y": 26.76,
+    "d": 12.1
+   },
+   {
+    "type": "flash",
+    "x": 24.01,
+    "y": 19.62,
+    "d": 5.66
+   },
+   {
+    "type": "mic",
+    "x": 24.01,
+    "y": 12.03,
+    "d": 2.4
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 5.245000000000003,
+    "y": 5.200000000000001,
+    "w": 25.40000000000001,
+    "h": 28.590000000000007,
+    "r": 8.064000000000002
+   }
+  ],
+  "colors": [
+   {
+    "name": "Purple",
+    "hex": "#cbc7d8",
+    "swatchApple": "#d1cdda",
+    "back": "#cbc7d8",
+    "plateau": "#dddae3",
+    "frame": "#cbc7d8",
+    "fit": {
+     "back": "#d0ccdc",
+     "plateau": "#dedbe4"
+    },
+    "tex": "tex/11/purple.jpg"
+   },
+   {
+    "name": "Yellow",
+    "hex": "#fde480",
+    "swatchApple": "#ffe681",
+    "back": "#fde480",
+    "plateau": "#fdea9c",
+    "frame": "#fde480",
+    "fit": {
+     "back": "#fff38a",
+     "plateau": "#fffba5"
+    },
+    "tex": "tex/11/yellow.jpg"
+   },
+   {
+    "name": "Green",
+    "hex": "#a3d7c1",
+    "swatchApple": "#aee1cd",
+    "back": "#a3d7c1",
+    "plateau": "#c6e8da",
+    "frame": "#a3d7c1",
+    "fit": {
+     "back": "#a8dbc6",
+     "plateau": "#c9ecde"
+    },
+    "tex": "tex/11/green.jpg"
+   },
+   {
+    "name": "Black",
+    "hex": "#1b1d1c",
+    "swatchApple": "#1f2020",
+    "back": "#1b1d1c",
+    "plateau": "#3b3b3d",
+    "frame": "#1b1d1c",
+    "fit": {
+     "back": "#2c2e2d",
+     "plateau": "#3a3a3d"
+    },
+    "tex": "tex/11/black.jpg"
+   },
+   {
+    "name": "White",
+    "hex": "#fbf8f1",
+    "swatchApple": "#f9f6ef",
+    "back": "#fbf8f1",
+    "plateau": "#fdf8f2",
+    "frame": "#fbf8f1",
+    "fit": {
+     "back": "#ffffff",
+     "plateau": "#ffffff"
+    },
+    "tex": "tex/11/white.jpg"
+   },
+   {
+    "name": "(PRODUCT)RED",
+    "hex": "#b7092c",
+    "swatchApple": "#ba0c2e",
+    "back": "#b7092c",
+    "plateau": "#ce384b",
+    "frame": "#b7092c",
+    "fit": {
+     "back": "#b80c2d",
+     "plateau": "#cd384b"
+    },
+    "tex": "tex/11/product-red.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "alu",
+   "back": "gloss",
+   "plateau": "matte"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "switch",
+    "a0": 19.58,
+    "a1": 27.2,
+    "bumps": [
+     [
+      20.58,
+      26.2
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 33.1,
+    "a1": 52.2,
+    "bumps": [
+     [
+      34.1,
+      51.2
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 12.96,
+    "a1": 62.72,
+    "port": {
+     "c": 37.85,
+     "w": 7.6,
+     "h": 2.2
+    },
+    "grille": [
+     14.46,
+     61.22
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 29.63,
+    "a1": 55.66,
+    "bumps": [
+     [
+      30.63,
+      41.55
+     ],
+     [
+      43.74,
+      54.66
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "11-pro",
+  "name": "iPhone 11 Pro",
+  "W": 71.4,
+  "H": 144.0,
+  "D": 8.1,
+  "corner": 17.77,
+  "n": 3.0,
+  "area": [
+   98,
+   168
+  ],
+  "case": [
+   73.8,
+   146.4
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 3.244999999999999,
+   "y": 3.1900000000000013,
+   "w": 30.59,
+   "h": 32.71,
+   "r": 8.5652
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 12.04,
+    "y": 12.04,
+    "d": 13
+   },
+   {
+    "type": "lens",
+    "x": 12.04,
+    "y": 27.06,
+    "d": 13
+   },
+   {
+    "type": "lens",
+    "x": 25.04,
+    "y": 19.55,
+    "d": 13
+   },
+   {
+    "type": "flash",
+    "x": 25.04,
+    "y": 9.31,
+    "d": 5.66
+   },
+   {
+    "type": "mic",
+    "x": 25.04,
+    "y": 29.78,
+    "d": 2.4
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 4.245000000000003,
+    "y": 4.690000000000003,
+    "w": 27.99000000000002,
+    "h": 29.710000000000015,
+    "r": 8.5652
+   }
+  ],
+  "colors": [
+   {
+    "name": "Midnight Green",
+    "hex": "#333e38",
+    "swatchApple": "#4e5851",
+    "back": "#333e38",
+    "plateau": "#677266",
+    "frame": "#333e38",
+    "fit": {
+     "back": "#3f4843",
+     "plateau": "#757e73"
+    },
+    "tex": "tex/11-pro/midnight-green.jpg"
+   },
+   {
+    "name": "Silver",
+    "hex": "#dfdfd7",
+    "swatchApple": "#ebebe3",
+    "back": "#dfdfd7",
+    "plateau": "#eae9e5",
+    "frame": "#dfdfd7",
+    "fit": {
+     "back": "#ddddd6",
+     "plateau": "#fefdf9"
+    },
+    "tex": "tex/11-pro/silver.jpg"
+   },
+   {
+    "name": "Space Gray",
+    "hex": "#343331",
+    "swatchApple": "#535150",
+    "back": "#343331",
+    "plateau": "#6c6b68",
+    "frame": "#343331",
+    "fit": {
+     "back": "#3f3f3d",
+     "plateau": "#787874"
+    },
+    "tex": "tex/11-pro/space-gray.jpg"
+   },
+   {
+    "name": "Gold",
+    "hex": "#edcbb2",
+    "swatchApple": "#fad7bd",
+    "back": "#edcbb2",
+    "plateau": "#f4d2b8",
+    "frame": "#edcbb2",
+    "fit": {
+     "back": "#f0ceb6",
+     "plateau": "#ffe5ca"
+    },
+    "tex": "tex/11-pro/gold.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "steel",
+   "back": "matte",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "switch",
+    "a0": 20.86,
+    "a1": 28.58,
+    "bumps": [
+     [
+      21.86,
+      27.58
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 34.84,
+    "a1": 54.38,
+    "bumps": [
+     [
+      35.84,
+      53.38
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 10.84,
+    "a1": 53.83,
+    "port": {
+     "c": 35.7,
+     "w": 7.6,
+     "h": 2.2
+    },
+    "grille": [
+     12.34,
+     52.33
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 31.16,
+    "a1": 58.05,
+    "bumps": [
+     [
+      32.16,
+      43.52
+     ],
+     [
+      45.69,
+      57.05
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "11-pro-max",
+  "name": "iPhone 11 Pro Max",
+  "W": 77.8,
+  "H": 158.0,
+  "D": 8.1,
+  "corner": 17.77,
+  "n": 3.0,
+  "area": [
+   108,
+   180
+  ],
+  "case": [
+   80.43,
+   160.4
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 3.2349999999999994,
+   "y": 3.1800000000000033,
+   "w": 30.61,
+   "h": 32.73,
+   "r": 8.5708
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 12.04,
+    "y": 12.04,
+    "d": 13
+   },
+   {
+    "type": "lens",
+    "x": 12.04,
+    "y": 27.06,
+    "d": 13
+   },
+   {
+    "type": "lens",
+    "x": 25.04,
+    "y": 19.55,
+    "d": 13
+   },
+   {
+    "type": "flash",
+    "x": 25.04,
+    "y": 9.31,
+    "d": 5.66
+   },
+   {
+    "type": "mic",
+    "x": 25.04,
+    "y": 29.78,
+    "d": 2.4
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 4.235000000000003,
+    "y": 4.680000000000005,
+    "w": 27.910000000000018,
+    "h": 29.73000000000001,
+    "r": 8.5708
+   }
+  ],
+  "colors": [
+   {
+    "name": "Midnight Green",
+    "hex": "#323d37",
+    "swatchApple": "#4e5851",
+    "back": "#323d37",
+    "plateau": "#687367",
+    "frame": "#323d37",
+    "fit": {
+     "back": "#3e4742",
+     "plateau": "#758075"
+    },
+    "tex": "tex/11-pro-max/midnight-green.jpg"
+   },
+   {
+    "name": "Silver",
+    "hex": "#dbdbd3",
+    "swatchApple": "#ebebe3",
+    "back": "#dbdbd3",
+    "plateau": "#e9e9e4",
+    "frame": "#dbdbd3",
+    "fit": {
+     "back": "#dadad2",
+     "plateau": "#fdfdf7"
+    },
+    "tex": "tex/11-pro-max/silver.jpg"
+   },
+   {
+    "name": "Space Gray",
+    "hex": "#343232",
+    "swatchApple": "#535150",
+    "back": "#343232",
+    "plateau": "#6e6d69",
+    "frame": "#343232",
+    "fit": {
+     "back": "#403e3e",
+     "plateau": "#7b7a76"
+    },
+    "tex": "tex/11-pro-max/space-gray.jpg"
+   },
+   {
+    "name": "Gold",
+    "hex": "#edcbb2",
+    "swatchApple": "#fad7bd",
+    "back": "#edcbb2",
+    "plateau": "#f4d1b6",
+    "frame": "#edcbb2",
+    "fit": {
+     "back": "#f0ceb6",
+     "plateau": "#ffe5c8"
+    },
+    "tex": "tex/11-pro-max/gold.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "steel",
+   "back": "matte",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "switch",
+    "a0": 20.86,
+    "a1": 28.58,
+    "bumps": [
+     [
+      21.86,
+      27.58
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 34.84,
+    "a1": 54.38,
+    "bumps": [
+     [
+      35.84,
+      53.38
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 11.34,
+    "a1": 59.65,
+    "port": {
+     "c": 38.88,
+     "w": 7.6,
+     "h": 2.2
+    },
+    "grille": [
+     12.84,
+     58.15
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 31.16,
+    "a1": 58.05,
+    "bumps": [
+     [
+      32.16,
+      43.52
+     ],
+     [
+      45.69,
+      57.05
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "12-mini",
+  "name": "iPhone 12 mini",
+  "W": 64.2,
+  "H": 131.5,
+  "D": 7.4,
+  "corner": 13.03,
+  "n": 3.0,
+  "area": [
+   92,
+   154
+  ],
+  "case": [
+   66.72,
+   133.9
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 1.67,
+   "y": 1.67,
+   "w": 29.090000000000003,
+   "h": 32.28,
+   "r": 8.1452
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 10.67,
+    "y": 10.67,
+    "d": 12.1
+   },
+   {
+    "type": "lens",
+    "x": 10.67,
+    "y": 24.95,
+    "d": 12.1
+   },
+   {
+    "type": "flash",
+    "x": 22.21,
+    "y": 17.81,
+    "d": 5.66
+   },
+   {
+    "type": "mic",
+    "x": 22.21,
+    "y": 10.22,
+    "d": 2.4
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 3.67,
+    "y": 3.67,
+    "w": 25.090000000000003,
+    "h": 28.28,
+    "r": 7.025200000000002
+   }
+  ],
+  "colors": [
+   {
+    "name": "Purple",
+    "hex": "#afa8de",
+    "swatchApple": "#b7afe6",
+    "back": "#afa8de",
+    "plateau": "#c9bff2",
+    "frame": "#afa8de",
+    "fit": {
+     "back": "#b4aee2",
+     "plateau": "#dacfff"
+    },
+    "tex": "tex/12-mini/purple.jpg"
+   },
+   {
+    "name": "Blue",
+    "hex": "#033357",
+    "swatchApple": "#023b63",
+    "back": "#033357",
+    "plateau": "#264d71",
+    "frame": "#033357",
+    "fit": {
+     "back": "#003257",
+     "plateau": "#3c5a7b"
+    },
+    "tex": "tex/12-mini/blue.jpg"
+   },
+   {
+    "name": "Green",
+    "hex": "#dcf3d8",
+    "swatchApple": "#d8efd5",
+    "back": "#dcf3d8",
+    "plateau": "#e8f6e5",
+    "frame": "#dcf3d8",
+    "fit": {
+     "back": "#eaffe6",
+     "plateau": "#fbfff8"
+    },
+    "tex": "tex/12-mini/green.jpg"
+   },
+   {
+    "name": "(PRODUCT)RED",
+    "hex": "#de3434",
+    "swatchApple": "#d82e2e",
+    "back": "#de3434",
+    "plateau": "#eb5f5e",
+    "frame": "#de3434",
+    "fit": {
+     "back": "#e24646",
+     "plateau": "#fa6c6b"
+    },
+    "tex": "tex/12-mini/product-red.jpg"
+   },
+   {
+    "name": "White",
+    "hex": "#f9f5f2",
+    "swatchApple": "#f6f2ef",
+    "back": "#f9f5f2",
+    "plateau": "#f9f5f4",
+    "frame": "#f9f5f2",
+    "fit": {
+     "back": "#ffffff",
+     "plateau": "#ffffff"
+    },
+    "tex": "tex/12-mini/white.jpg"
+   },
+   {
+    "name": "Black",
+    "hex": "#1d1a21",
+    "swatchApple": "#25212b",
+    "back": "#1d1a21",
+    "plateau": "#38373c",
+    "frame": "#1d1a21",
+    "fit": {
+     "back": "#2f2d32",
+     "plateau": "#4b494d"
+    },
+    "tex": "tex/12-mini/black.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "alu",
+   "back": "gloss",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "switch",
+    "a0": 19.52,
+    "a1": 27.22,
+    "bumps": [
+     [
+      20.52,
+      26.22
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 33.78,
+    "a1": 53.58,
+    "bumps": [
+     [
+      34.78,
+      52.58
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 11.76,
+    "a1": 47.92,
+    "port": {
+     "c": 32.09,
+     "w": 7.6,
+     "h": 2.2
+    },
+    "grille": [
+     13.26,
+     46.42
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 30.03,
+    "a1": 57.33,
+    "bumps": [
+     [
+      31.03,
+      42.33
+     ],
+     [
+      45.03,
+      56.33
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "12",
+  "name": "iPhone 12",
+  "W": 71.5,
+  "H": 146.7,
+  "D": 7.4,
+  "corner": 14.64,
+  "n": 3.0,
+  "area": [
+   100,
+   170
+  ],
+  "case": [
+   75.01,
+   150.03
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 3.43,
+   "y": 3.43,
+   "w": 30.700000000000003,
+   "h": 32.87,
+   "r": 8.596000000000002
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 12.73,
+    "y": 12.73,
+    "d": 12.1
+   },
+   {
+    "type": "lens",
+    "x": 12.73,
+    "y": 27.01,
+    "d": 12.1
+   },
+   {
+    "type": "flash",
+    "x": 25.28,
+    "y": 19.87,
+    "d": 5.66
+   },
+   {
+    "type": "mic",
+    "x": 25.28,
+    "y": 12.28,
+    "d": 2.4
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 5.43,
+    "y": 5.43,
+    "w": 26.700000000000003,
+    "h": 28.869999999999997,
+    "r": 7.476000000000002
+   }
+  ],
+  "colors": [
+   {
+    "name": "Purple",
+    "hex": "#afa8de",
+    "swatchApple": "#b7afe6",
+    "back": "#afa8de",
+    "plateau": "#cac0f4",
+    "frame": "#afa8de",
+    "fit": {
+     "back": "#b4ade2",
+     "plateau": "#d8cdff"
+    },
+    "tex": "tex/12/purple.jpg"
+   },
+   {
+    "name": "Blue",
+    "hex": "#033357",
+    "swatchApple": "#023b63",
+    "back": "#033357",
+    "plateau": "#274d71",
+    "frame": "#033357",
+    "fit": {
+     "back": "#003257",
+     "plateau": "#3c5979"
+    },
+    "tex": "tex/12/blue.jpg"
+   },
+   {
+    "name": "Green",
+    "hex": "#dcf3d9",
+    "swatchApple": "#d8efd5",
+    "back": "#dcf3d9",
+    "plateau": "#e8f6e5",
+    "frame": "#dcf3d9",
+    "fit": {
+     "back": "#eaffe7",
+     "plateau": "#f7fff4"
+    },
+    "tex": "tex/12/green.jpg"
+   },
+   {
+    "name": "(PRODUCT)RED",
+    "hex": "#dd3333",
+    "swatchApple": "#d82e2e",
+    "back": "#dd3333",
+    "plateau": "#ea5f5e",
+    "frame": "#dd3333",
+    "fit": {
+     "back": "#e14444",
+     "plateau": "#f16a69"
+    },
+    "tex": "tex/12/product-red.jpg"
+   },
+   {
+    "name": "White",
+    "hex": "#f9f5f2",
+    "swatchApple": "#f6f2ef",
+    "back": "#f9f5f2",
+    "plateau": "#f8f5f3",
+    "frame": "#f9f5f2",
+    "fit": {
+     "back": "#ffffff",
+     "plateau": "#ffffff"
+    },
+    "tex": "tex/12/white.jpg"
+   },
+   {
+    "name": "Black",
+    "hex": "#1c1a21",
+    "swatchApple": "#25212b",
+    "back": "#1c1a21",
+    "plateau": "#38373c",
+    "frame": "#1c1a21",
+    "fit": {
+     "back": "#2c2c30",
+     "plateau": "#4a494c"
+    },
+    "tex": "tex/12/black.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "alu",
+   "back": "gloss",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "switch",
+    "a0": 22.14,
+    "a1": 29.84,
+    "bumps": [
+     [
+      23.14,
+      28.84
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 36.41,
+    "a1": 56.21,
+    "bumps": [
+     [
+      37.41,
+      55.21
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 13.15,
+    "a1": 53.82,
+    "port": {
+     "c": 35.74,
+     "w": 7.6,
+     "h": 2.2
+    },
+    "grille": [
+     14.65,
+     52.32
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 32.66,
+    "a1": 59.96,
+    "bumps": [
+     [
+      33.66,
+      44.96
+     ],
+     [
+      47.66,
+      58.96
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "12-pro",
+  "name": "iPhone 12 Pro",
+  "W": 71.5,
+  "H": 146.7,
+  "D": 7.4,
+  "corner": 14.64,
+  "n": 3.0,
+  "area": [
+   100,
+   170
+  ],
+  "case": [
+   75.01,
+   150.03
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 2.12,
+   "y": 2.12,
+   "w": 33.32,
+   "h": 35.5,
+   "r": 9.329600000000001
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 12.16,
+    "y": 12.16,
+    "d": 12.45
+   },
+   {
+    "type": "lens",
+    "x": 12.16,
+    "y": 27.58,
+    "d": 12.45
+   },
+   {
+    "type": "lens",
+    "x": 25.51,
+    "y": 19.87,
+    "d": 12.45
+   },
+   {
+    "type": "flash",
+    "x": 25.51,
+    "y": 9.17,
+    "d": 6.28
+   },
+   {
+    "type": "mic",
+    "x": 30.23,
+    "y": 27.38,
+    "d": 1.15
+   },
+   {
+    "type": "sensor",
+    "x": 25.51,
+    "y": 30.57,
+    "d": 6.28,
+    "note": "LiDAR position mirrored from flash (not dimensioned by Apple)"
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 4.12,
+    "y": 4.12,
+    "w": 29.32,
+    "h": 31.5,
+    "r": 8.2096
+   }
+  ],
+  "colors": [
+   {
+    "name": "Pacific Blue",
+    "hex": "#26414d",
+    "swatchApple": "#2d4e5c",
+    "back": "#26414d",
+    "plateau": "#536e7c",
+    "frame": "#26414d",
+    "fit": {
+     "back": "#334853",
+     "plateau": "#5f7784"
+    },
+    "tex": "tex/12-pro/pacific-blue.jpg"
+   },
+   {
+    "name": "Gold",
+    "hex": "#fcecd5",
+    "swatchApple": "#fcebd3",
+    "back": "#fcecd5",
+    "plateau": "#f3dfc4",
+    "frame": "#fcecd5",
+    "fit": {
+     "back": "#fff9e1",
+     "plateau": "#ffedd1"
+    },
+    "tex": "tex/12-pro/gold.jpg"
+   },
+   {
+    "name": "Graphite",
+    "hex": "#44433f",
+    "swatchApple": "#52514d",
+    "back": "#44433f",
+    "plateau": "#73716d",
+    "frame": "#44433f",
+    "fit": {
+     "back": "#4d4c48",
+     "plateau": "#7c7a76"
+    },
+    "tex": "tex/12-pro/graphite.jpg"
+   },
+   {
+    "name": "Silver",
+    "hex": "#e7e8e3",
+    "swatchApple": "#e3e4df",
+    "back": "#e7e8e3",
+    "plateau": "#e4e5e0",
+    "frame": "#e7e8e3",
+    "fit": {
+     "back": "#e7e8e3",
+     "plateau": "#e9eae5"
+    },
+    "tex": "tex/12-pro/silver.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "steel",
+   "back": "matte",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "switch",
+    "a0": 22.14,
+    "a1": 29.84,
+    "bumps": [
+     [
+      23.14,
+      28.84
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 36.41,
+    "a1": 56.21,
+    "bumps": [
+     [
+      37.41,
+      55.21
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 13.15,
+    "a1": 53.82,
+    "port": {
+     "c": 35.74,
+     "w": 7.6,
+     "h": 2.2
+    },
+    "grille": [
+     14.65,
+     52.32
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 32.66,
+    "a1": 59.96,
+    "bumps": [
+     [
+      33.66,
+      44.96
+     ],
+     [
+      47.66,
+      58.96
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "12-pro-max",
+  "name": "iPhone 12 Pro Max",
+  "W": 78.1,
+  "H": 160.8,
+  "D": 7.4,
+  "corner": 15.96,
+  "n": 3.0,
+  "area": [
+   108,
+   186
+  ],
+  "case": [
+   81.79,
+   163.75
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 1.7,
+   "y": 1.7,
+   "w": 38.48,
+   "h": 40.93,
+   "r": 10.7744
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 13.43,
+    "y": 13.43,
+    "d": 14.11
+   },
+   {
+    "type": "lens",
+    "x": 13.43,
+    "y": 30.9,
+    "d": 14.11
+   },
+   {
+    "type": "lens",
+    "x": 28.56,
+    "y": 22.16,
+    "d": 14.11
+   },
+   {
+    "type": "flash",
+    "x": 28.56,
+    "y": 10.11,
+    "d": 6.28
+   },
+   {
+    "type": "mic",
+    "x": 33.69,
+    "y": 30.89,
+    "d": 1.15
+   },
+   {
+    "type": "sensor",
+    "x": 28.56,
+    "y": 34.21,
+    "d": 6.28,
+    "note": "LiDAR position mirrored from flash (not dimensioned by Apple)"
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 3.7,
+    "y": 3.7,
+    "w": 34.48,
+    "h": 36.93,
+    "r": 9.6544
+   }
+  ],
+  "colors": [
+   {
+    "name": "Pacific Blue",
+    "hex": "#27424d",
+    "swatchApple": "#2d4e5c",
+    "back": "#27424d",
+    "plateau": "#56717d",
+    "frame": "#27424d",
+    "fit": {
+     "back": "#344a53",
+     "plateau": "#627a85"
+    },
+    "tex": "tex/12-pro-max/pacific-blue.jpg"
+   },
+   {
+    "name": "Gold",
+    "hex": "#fdedd6",
+    "swatchApple": "#fcebd3",
+    "back": "#fdedd6",
+    "plateau": "#f5e2c7",
+    "frame": "#fdedd6",
+    "fit": {
+     "back": "#fffae2",
+     "plateau": "#fff1d5"
+    },
+    "tex": "tex/12-pro-max/gold.jpg"
+   },
+   {
+    "name": "Graphite",
+    "hex": "#44433f",
+    "swatchApple": "#52514d",
+    "back": "#44433f",
+    "plateau": "#75736e",
+    "frame": "#44433f",
+    "fit": {
+     "back": "#4d4c49",
+     "plateau": "#7e7c77"
+    },
+    "tex": "tex/12-pro-max/graphite.jpg"
+   },
+   {
+    "name": "Silver",
+    "hex": "#e8e9e4",
+    "swatchApple": "#e3e4df",
+    "back": "#e8e9e4",
+    "plateau": "#e6e7e2",
+    "frame": "#e8e9e4",
+    "fit": {
+     "back": "#e8e9e4",
+     "plateau": "#ebece8"
+    },
+    "tex": "tex/12-pro-max/silver.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "steel",
+   "back": "matte",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "switch",
+    "a0": 29.49,
+    "a1": 37.19,
+    "bumps": [
+     [
+      30.49,
+      36.19
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 43.75,
+    "a1": 63.55,
+    "bumps": [
+     [
+      44.75,
+      62.55
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 14.22,
+    "a1": 59.4,
+    "port": {
+     "c": 39.06,
+     "w": 7.6,
+     "h": 2.2
+    },
+    "grille": [
+     15.72,
+     57.9
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 40.0,
+    "a1": 67.3,
+    "bumps": [
+     [
+      41.0,
+      52.3
+     ],
+     [
+      55.0,
+      66.3
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "13-mini",
+  "name": "iPhone 13 mini",
+  "W": 64.2,
+  "H": 131.5,
+  "D": 7.65,
+  "corner": 14.09,
+  "n": 3.0,
+  "area": [
+   90,
+   156
+  ],
+  "case": [
+   68.07,
+   136.06
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 0.2699999999999996,
+   "y": 1.7699999999999996,
+   "w": 32.07,
+   "h": 31.97,
+   "r": 8.951600000000001
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 10.85,
+    "y": 10.85,
+    "d": 13.69
+   },
+   {
+    "type": "lens",
+    "x": 23.21,
+    "y": 23.21,
+    "d": 13.69
+   },
+   {
+    "type": "mic",
+    "x": 9.4,
+    "y": 24.66,
+    "d": 2.4
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 1.8699999999999992,
+    "y": 3.369999999999999,
+    "w": 28.87000000000001,
+    "h": 28.77000000000001,
+    "r": 8.951600000000001
+   }
+  ],
+  "colors": [
+   {
+    "name": "Green",
+    "hex": "#364735",
+    "swatchApple": "#394c38",
+    "back": "#364735",
+    "plateau": "#576453",
+    "frame": "#364735",
+    "fit": {
+     "back": "#475446",
+     "plateau": "#636f5f"
+    },
+    "tex": "tex/13-mini/green.jpg"
+   },
+   {
+    "name": "Pink",
+    "hex": "#f8dcd7",
+    "swatchApple": "#faddd7",
+    "back": "#f8dcd7",
+    "plateau": "#fae2de",
+    "frame": "#f8dcd7",
+    "fit": {
+     "back": "#ffeae5",
+     "plateau": "#fff1ec"
+    },
+    "tex": "tex/13-mini/pink.jpg"
+   },
+   {
+    "name": "Blue",
+    "hex": "#205d7a",
+    "swatchApple": "#276787",
+    "back": "#205d7a",
+    "plateau": "#62809c",
+    "frame": "#205d7a",
+    "fit": {
+     "back": "#336580",
+     "plateau": "#6d88a3"
+    },
+    "tex": "tex/13-mini/blue.jpg"
+   },
+   {
+    "name": "Midnight",
+    "hex": "#161d23",
+    "swatchApple": "#232a31",
+    "back": "#161d23",
+    "plateau": "#3b3e45",
+    "frame": "#161d23",
+    "fit": {
+     "back": "#282d30",
+     "plateau": "#4c4e54"
+    },
+    "tex": "tex/13-mini/midnight.jpg"
+   },
+   {
+    "name": "Starlight",
+    "hex": "#f9f4f0",
+    "swatchApple": "#faf6f2",
+    "back": "#f9f4f0",
+    "plateau": "#f7f2ef",
+    "frame": "#f9f4f0",
+    "fit": {
+     "back": "#ffffff",
+     "plateau": "#fffffe"
+    },
+    "tex": "tex/13-mini/starlight.jpg"
+   },
+   {
+    "name": "(PRODUCT)RED",
+    "hex": "#940111",
+    "swatchApple": "#bf0013",
+    "back": "#940111",
+    "plateau": "#b94248",
+    "frame": "#940111",
+    "fit": {
+     "back": "#94000e",
+     "plateau": "#bf5156"
+    },
+    "tex": "tex/13-mini/product-red.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "alu",
+   "back": "gloss",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "switch",
+    "a0": 19.52,
+    "a1": 27.22,
+    "bumps": [
+     [
+      20.52,
+      26.22
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 33.61,
+    "a1": 53.75,
+    "bumps": [
+     [
+      34.61,
+      52.75
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 12.48,
+    "a1": 47.96,
+    "port": {
+     "c": 32.09,
+     "w": 7.6,
+     "h": 2.2
+    },
+    "grille": [
+     13.98,
+     46.46
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 29.86,
+    "a1": 57.5,
+    "bumps": [
+     [
+      30.86,
+      42.5
+     ],
+     [
+      44.86,
+      56.5
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "13",
+  "name": "iPhone 13",
+  "W": 71.5,
+  "H": 146.7,
+  "D": 7.65,
+  "corner": 15.89,
+  "n": 3.0,
+  "area": [
+   98,
+   170
+  ],
+  "case": [
+   76.12,
+   151.13
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 1.15,
+   "y": 1.15,
+   "w": 33.97,
+   "h": 35.550000000000004,
+   "r": 9.511600000000001
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 11.88,
+    "y": 11.88,
+    "d": 13.69
+   },
+   {
+    "type": "lens",
+    "x": 24.24,
+    "y": 24.24,
+    "d": 13.69
+   },
+   {
+    "type": "flash",
+    "x": 26.11,
+    "y": 10.01,
+    "d": 6.28
+   },
+   {
+    "type": "mic",
+    "x": 10.43,
+    "y": 25.69,
+    "d": 2.4
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 3.15,
+    "y": 3.15,
+    "w": 29.97,
+    "h": 31.550000000000004,
+    "r": 8.3916
+   }
+  ],
+  "colors": [
+   {
+    "name": "Green",
+    "hex": "#354634",
+    "swatchApple": "#394c38",
+    "back": "#354634",
+    "plateau": "#566352",
+    "frame": "#354634",
+    "fit": {
+     "back": "#455344",
+     "plateau": "#626e5f"
+    },
+    "tex": "tex/13/green.jpg"
+   },
+   {
+    "name": "Pink",
+    "hex": "#f7dbd7",
+    "swatchApple": "#faddd7",
+    "back": "#f7dbd7",
+    "plateau": "#fae2de",
+    "frame": "#f7dbd7",
+    "fit": {
+     "back": "#ffe9e5",
+     "plateau": "#fff1ec"
+    },
+    "tex": "tex/13/pink.jpg"
+   },
+   {
+    "name": "Blue",
+    "hex": "#205d7a",
+    "swatchApple": "#276787",
+    "back": "#205d7a",
+    "plateau": "#607e9a",
+    "frame": "#205d7a",
+    "fit": {
+     "back": "#32647f",
+     "plateau": "#6b86a1"
+    },
+    "tex": "tex/13/blue.jpg"
+   },
+   {
+    "name": "Midnight",
+    "hex": "#151c23",
+    "swatchApple": "#232a31",
+    "back": "#151c23",
+    "plateau": "#3a3d44",
+    "frame": "#151c23",
+    "fit": {
+     "back": "#252a2f",
+     "plateau": "#4b4d53"
+    },
+    "tex": "tex/13/midnight.jpg"
+   },
+   {
+    "name": "Starlight",
+    "hex": "#f9f4f0",
+    "swatchApple": "#faf6f2",
+    "back": "#f9f4f0",
+    "plateau": "#f7f2ef",
+    "frame": "#f9f4f0",
+    "fit": {
+     "back": "#ffffff",
+     "plateau": "#fffffe"
+    },
+    "tex": "tex/13/starlight.jpg"
+   },
+   {
+    "name": "(PRODUCT)RED",
+    "hex": "#920110",
+    "swatchApple": "#bf0013",
+    "back": "#920110",
+    "plateau": "#b94047",
+    "frame": "#920110",
+    "fit": {
+     "back": "#92000c",
+     "plateau": "#bf5056"
+    },
+    "tex": "tex/13/product-red.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "alu",
+   "back": "gloss",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "switch",
+    "a0": 28.32,
+    "a1": 36.12,
+    "bumps": [
+     [
+      29.32,
+      35.12
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 42.46,
+    "a1": 62.6,
+    "bumps": [
+     [
+      43.46,
+      61.6
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 13.11,
+    "a1": 53.86,
+    "port": {
+     "c": 35.74,
+     "w": 7.6,
+     "h": 2.2
+    },
+    "grille": [
+     14.61,
+     52.36
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 38.71,
+    "a1": 66.35,
+    "bumps": [
+     [
+      39.71,
+      51.35
+     ],
+     [
+      53.71,
+      65.35
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "13-pro",
+  "name": "iPhone 13 Pro",
+  "W": 71.5,
+  "H": 146.7,
+  "D": 7.65,
+  "corner": 15.89,
+  "n": 3.0,
+  "area": [
+   98,
+   170
+  ],
+  "case": [
+   76.12,
+   151.13
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 1.15,
+   "y": 1.15,
+   "w": 41.24,
+   "h": 42.47,
+   "r": 11.547200000000002
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 13.43,
+    "y": 13.43,
+    "d": 15.53
+   },
+   {
+    "type": "lens",
+    "x": 13.43,
+    "y": 31.35,
+    "d": 15.53
+   },
+   {
+    "type": "lens",
+    "x": 30.08,
+    "y": 22.39,
+    "d": 15.8
+   },
+   {
+    "type": "flash",
+    "x": 30.08,
+    "y": 9.42,
+    "d": 6.3
+   },
+   {
+    "type": "sensor",
+    "x": 30.08,
+    "y": 35.36,
+    "d": 6.3,
+    "note": "LiDAR position mirrored from flash (not dimensioned by Apple)"
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 3.15,
+    "y": 3.15,
+    "w": 37.24,
+    "h": 38.47,
+    "r": 10.427200000000001
+   }
+  ],
+  "colors": [
+   {
+    "name": "Alpine Green",
+    "hex": "#414f40",
+    "swatchApple": "#576856",
+    "back": "#414f40",
+    "plateau": "#5b715c",
+    "frame": "#414f40",
+    "fit": {
+     "back": "#4a5649",
+     "plateau": "#667a67"
+    },
+    "tex": "tex/13-pro/alpine-green.jpg"
+   },
+   {
+    "name": "Silver",
+    "hex": "#eaebe6",
+    "swatchApple": "#f1f2ed",
+    "back": "#eaebe6",
+    "plateau": "#e8e9e4",
+    "frame": "#eaebe6",
+    "fit": {
+     "back": "#ebece7",
+     "plateau": "#eeefea"
+    },
+    "tex": "tex/13-pro/silver.jpg"
+   },
+   {
+    "name": "Gold",
+    "hex": "#eedcc7",
+    "swatchApple": "#fae7cf",
+    "back": "#eedcc7",
+    "plateau": "#eddecc",
+    "frame": "#eedcc7",
+    "fit": {
+     "back": "#f3e0cb",
+     "plateau": "#f7e8d6"
+    },
+    "tex": "tex/13-pro/gold.jpg"
+   },
+   {
+    "name": "Graphite",
+    "hex": "#4b4a46",
+    "swatchApple": "#54524f",
+    "back": "#4b4a46",
+    "plateau": "#6f6e69",
+    "frame": "#4b4a46",
+    "fit": {
+     "back": "#53524e",
+     "plateau": "#787773"
+    },
+    "tex": "tex/13-pro/graphite.jpg"
+   },
+   {
+    "name": "Sierra Blue",
+    "hex": "#90a4bd",
+    "swatchApple": "#a7c1d9",
+    "back": "#90a4bd",
+    "plateau": "#a2b7cd",
+    "frame": "#90a4bd",
+    "fit": {
+     "back": "#92a5bc",
+     "plateau": "#a8bdd2"
+    },
+    "tex": "tex/13-pro/sierra-blue.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "steel",
+   "back": "matte",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "switch",
+    "a0": 28.32,
+    "a1": 36.12,
+    "bumps": [
+     [
+      29.32,
+      35.12
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 42.48,
+    "a1": 62.58,
+    "bumps": [
+     [
+      43.48,
+      61.58
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 13.11,
+    "a1": 53.86,
+    "port": {
+     "c": 35.74,
+     "w": 7.6,
+     "h": 2.2
+    },
+    "grille": [
+     14.61,
+     52.36
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 38.73,
+    "a1": 66.33,
+    "bumps": [
+     [
+      39.73,
+      51.33
+     ],
+     [
+      53.73,
+      65.33
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "13-pro-max",
+  "name": "iPhone 13 Pro Max",
+  "W": 78.1,
+  "H": 160.8,
+  "D": 7.65,
+  "corner": 17.32,
+  "n": 3.0,
+  "area": [
+   106,
+   184
+  ],
+  "case": [
+   82.13,
+   165.1
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 1.15,
+   "y": 1.15,
+   "w": 41.24,
+   "h": 42.47,
+   "r": 11.547200000000002
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 13.43,
+    "y": 13.43,
+    "d": 15.53
+   },
+   {
+    "type": "lens",
+    "x": 13.43,
+    "y": 31.35,
+    "d": 15.53
+   },
+   {
+    "type": "lens",
+    "x": 30.08,
+    "y": 22.39,
+    "d": 15.53
+   },
+   {
+    "type": "flash",
+    "x": 30.08,
+    "y": 9.42,
+    "d": 6.28
+   },
+   {
+    "type": "mic",
+    "x": 35.76,
+    "y": 32.21,
+    "d": 1.15
+   },
+   {
+    "type": "sensor",
+    "x": 30.08,
+    "y": 35.36,
+    "d": 6.28,
+    "note": "LiDAR position mirrored from flash (not dimensioned by Apple)"
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 3.15,
+    "y": 3.15,
+    "w": 37.24,
+    "h": 38.47,
+    "r": 10.427200000000001
+   }
+  ],
+  "colors": [
+   {
+    "name": "Alpine Green",
+    "hex": "#414f40",
+    "swatchApple": "#576856",
+    "back": "#414f40",
+    "plateau": "#5b715c",
+    "frame": "#414f40",
+    "fit": {
+     "back": "#4a564a",
+     "plateau": "#667a67"
+    },
+    "tex": "tex/13-pro-max/alpine-green.jpg"
+   },
+   {
+    "name": "Silver",
+    "hex": "#eaebe6",
+    "swatchApple": "#f1f2ed",
+    "back": "#eaebe6",
+    "plateau": "#e8e9e4",
+    "frame": "#eaebe6",
+    "fit": {
+     "back": "#ebece7",
+     "plateau": "#eeefea"
+    },
+    "tex": "tex/13-pro-max/silver.jpg"
+   },
+   {
+    "name": "Gold",
+    "hex": "#eedcc7",
+    "swatchApple": "#fae7cf",
+    "back": "#eedcc7",
+    "plateau": "#eddecb",
+    "frame": "#eedcc7",
+    "fit": {
+     "back": "#f3e0cc",
+     "plateau": "#f7e8d5"
+    },
+    "tex": "tex/13-pro-max/gold.jpg"
+   },
+   {
+    "name": "Graphite",
+    "hex": "#4b4a46",
+    "swatchApple": "#54524f",
+    "back": "#4b4a46",
+    "plateau": "#6f6d69",
+    "frame": "#4b4a46",
+    "fit": {
+     "back": "#53524f",
+     "plateau": "#787673"
+    },
+    "tex": "tex/13-pro-max/graphite.jpg"
+   },
+   {
+    "name": "Sierra Blue",
+    "hex": "#90a4bd",
+    "swatchApple": "#a7c1d9",
+    "back": "#90a4bd",
+    "plateau": "#a2b7cd",
+    "frame": "#90a4bd",
+    "fit": {
+     "back": "#92a5bd",
+     "plateau": "#a8bdd2"
+    },
+    "tex": "tex/13-pro-max/sierra-blue.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "steel",
+   "back": "matte",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "switch",
+    "a0": 28.32,
+    "a1": 36.12,
+    "bumps": [
+     [
+      29.32,
+      35.12
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 42.48,
+    "a1": 62.58,
+    "bumps": [
+     [
+      43.48,
+      61.58
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 14.18,
+    "a1": 59.44,
+    "port": {
+     "c": 39.06,
+     "w": 7.6,
+     "h": 2.2
+    },
+    "grille": [
+     15.68,
+     57.94
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 38.73,
+    "a1": 66.33,
+    "bumps": [
+     [
+      39.73,
+      51.33
+     ],
+     [
+      53.73,
+      65.33
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "14",
+  "name": "iPhone 14",
+  "W": 71.5,
+  "H": 146.7,
+  "D": 7.8,
+  "corner": 16.14,
+  "n": 3.0,
+  "area": [
+   98,
+   174
+  ],
+  "case": [
+   75.01,
+   150.03
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 1.15,
+   "y": 1.15,
+   "w": 34.75,
+   "h": 34.75,
+   "r": 9.73
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 11.88,
+    "y": 11.88,
+    "d": 14.38
+   },
+   {
+    "type": "lens",
+    "x": 24.63,
+    "y": 24.63,
+    "d": 14.38
+   },
+   {
+    "type": "flash",
+    "x": 26.3,
+    "y": 10.21,
+    "d": 6.28
+   },
+   {
+    "type": "mic",
+    "x": 10.62,
+    "y": 25.89,
+    "d": 2.1
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 3.15,
+    "y": 3.15,
+    "w": 30.75,
+    "h": 30.75,
+    "r": 8.610000000000001
+   }
+  ],
+  "colors": [
+   {
+    "name": "Blue",
+    "hex": "#9caec2",
+    "swatchApple": "#a0b4c7",
+    "back": "#9caec2",
+    "plateau": "#b0c1d1",
+    "frame": "#9caec2",
+    "fit": {
+     "back": "#a2b3c7",
+     "plateau": "#b6c6d6"
+    },
+    "tex": "tex/14/blue.jpg"
+   },
+   {
+    "name": "Purple",
+    "hex": "#e5daeb",
+    "swatchApple": "#e6ddeb",
+    "back": "#e5daeb",
+    "plateau": "#e5ddea",
+    "frame": "#e5daeb",
+    "fit": {
+     "back": "#ece1f2",
+     "plateau": "#ece4f1"
+    },
+    "tex": "tex/14/purple.jpg"
+   },
+   {
+    "name": "Yellow",
+    "hex": "#fee469",
+    "swatchApple": "#f9e479",
+    "back": "#fee469",
+    "plateau": "#f0e29c",
+    "frame": "#fee469",
+    "fit": {
+     "back": "#fff373",
+     "plateau": "#fef0a8"
+    },
+    "tex": "tex/14/yellow.jpg"
+   },
+   {
+    "name": "Midnight",
+    "hex": "#1b2228",
+    "swatchApple": "#222930",
+    "back": "#1b2228",
+    "plateau": "#3d4047",
+    "frame": "#1b2228",
+    "fit": {
+     "back": "#2d3136",
+     "plateau": "#4d5056"
+    },
+    "tex": "tex/14/midnight.jpg"
+   },
+   {
+    "name": "Starlight",
+    "hex": "#f9f4f0",
+    "swatchApple": "#faf6f2",
+    "back": "#f9f4f0",
+    "plateau": "#f2edea",
+    "frame": "#f9f4f0",
+    "fit": {
+     "back": "#ffffff",
+     "plateau": "#fffcf9"
+    },
+    "tex": "tex/14/starlight.jpg"
+   },
+   {
+    "name": "(PRODUCT)RED",
+    "hex": "#e20726",
+    "swatchApple": "#fc0324",
+    "back": "#e20726",
+    "plateau": "#e3464e",
+    "frame": "#e20726",
+    "fit": {
+     "back": "#e30626",
+     "plateau": "#e8545b"
+    },
+    "tex": "tex/14/product-red.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "alu",
+   "back": "gloss",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "switch",
+    "a0": 28.02,
+    "a1": 35.94,
+    "bumps": [
+     [
+      29.02,
+      34.94
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 42.36,
+    "a1": 62.7,
+    "bumps": [
+     [
+      43.36,
+      61.7
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 13.11,
+    "a1": 53.86,
+    "port": {
+     "c": 35.74,
+     "w": 7.6,
+     "h": 2.2
+    },
+    "grille": [
+     14.61,
+     52.36
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 38.51,
+    "a1": 66.55,
+    "bumps": [
+     [
+      39.51,
+      51.35
+     ],
+     [
+      53.71,
+      65.55
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "14-plus",
+  "name": "iPhone 14 Plus",
+  "W": 78.1,
+  "H": 160.8,
+  "D": 7.8,
+  "corner": 15.96,
+  "n": 3.0,
+  "area": [
+   104,
+   184
+  ],
+  "case": [
+   82.3,
+   165.18
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 1.28,
+   "y": 1.28,
+   "w": 35.29,
+   "h": 35.29,
+   "r": 9.881200000000002
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 12.55,
+    "y": 12.55,
+    "d": 14.38
+   },
+   {
+    "type": "lens",
+    "x": 25.3,
+    "y": 25.3,
+    "d": 14.38
+   },
+   {
+    "type": "flash",
+    "x": 26.97,
+    "y": 10.87,
+    "d": 6.28
+   },
+   {
+    "type": "mic",
+    "x": 11.29,
+    "y": 26.56,
+    "d": 2.1
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 3.2800000000000002,
+    "y": 3.2800000000000002,
+    "w": 31.29,
+    "h": 31.29,
+    "r": 8.7612
+   }
+  ],
+  "colors": [
+   {
+    "name": "Blue",
+    "hex": "#9dafc3",
+    "swatchApple": "#a0b4c7",
+    "back": "#9dafc3",
+    "plateau": "#b0c1d1",
+    "frame": "#9dafc3",
+    "fit": {
+     "back": "#a2b4c8",
+     "plateau": "#b6c6d6"
+    },
+    "tex": "tex/14-plus/blue.jpg"
+   },
+   {
+    "name": "Purple",
+    "hex": "#e6dbeb",
+    "swatchApple": "#e6ddeb",
+    "back": "#e6dbeb",
+    "plateau": "#e5ddea",
+    "frame": "#e6dbeb",
+    "fit": {
+     "back": "#ede2f2",
+     "plateau": "#ece4f1"
+    },
+    "tex": "tex/14-plus/purple.jpg"
+   },
+   {
+    "name": "Yellow",
+    "hex": "#fee469",
+    "swatchApple": "#f9e479",
+    "back": "#fee469",
+    "plateau": "#f1e29c",
+    "frame": "#fee469",
+    "fit": {
+     "back": "#fff372",
+     "plateau": "#fff1a8"
+    },
+    "tex": "tex/14-plus/yellow.jpg"
+   },
+   {
+    "name": "Midnight",
+    "hex": "#1b2228",
+    "swatchApple": "#222930",
+    "back": "#1b2228",
+    "plateau": "#3d4047",
+    "frame": "#1b2228",
+    "fit": {
+     "back": "#2b3034",
+     "plateau": "#4e5055"
+    },
+    "tex": "tex/14-plus/midnight.jpg"
+   },
+   {
+    "name": "Starlight",
+    "hex": "#f9f4f0",
+    "swatchApple": "#faf6f2",
+    "back": "#f9f4f0",
+    "plateau": "#f2edea",
+    "frame": "#f9f4f0",
+    "fit": {
+     "back": "#ffffff",
+     "plateau": "#fffcf9"
+    },
+    "tex": "tex/14-plus/starlight.jpg"
+   },
+   {
+    "name": "(PRODUCT)RED",
+    "hex": "#e50726",
+    "swatchApple": "#fc0324",
+    "back": "#e50726",
+    "plateau": "#e3464e",
+    "frame": "#e50726",
+    "fit": {
+     "back": "#e60024",
+     "plateau": "#e8545b"
+    },
+    "tex": "tex/14-plus/product-red.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "alu",
+   "back": "gloss",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "switch",
+    "a0": 28.02,
+    "a1": 35.94,
+    "bumps": [
+     [
+      29.02,
+      34.94
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 42.36,
+    "a1": 62.7,
+    "bumps": [
+     [
+      43.36,
+      61.7
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 14.18,
+    "a1": 59.44,
+    "port": {
+     "c": 39.06,
+     "w": 7.6,
+     "h": 2.2
+    },
+    "grille": [
+     15.68,
+     57.94
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 38.51,
+    "a1": 66.55,
+    "bumps": [
+     [
+      39.51,
+      51.35
+     ],
+     [
+      53.71,
+      65.55
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "14-pro",
+  "name": "iPhone 14 Pro",
+  "W": 71.5,
+  "H": 147.5,
+  "D": 7.85,
+  "corner": 17.32,
+  "n": 3.0,
+  "area": [
+   100,
+   172
+  ],
+  "case": [
+   75.01,
+   150.03
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 2.19,
+   "y": 2.19,
+   "w": 41.93,
+   "h": 43.42,
+   "r": 11.740400000000001
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 14.28,
+    "y": 14.28,
+    "d": 15.61
+   },
+   {
+    "type": "lens",
+    "x": 14.28,
+    "y": 33.52,
+    "d": 15.61
+   },
+   {
+    "type": "lens",
+    "x": 32.12,
+    "y": 23.9,
+    "d": 15.61
+   },
+   {
+    "type": "flash",
+    "x": 32.12,
+    "y": 10.32,
+    "d": 6.9
+   },
+   {
+    "type": "mic",
+    "x": 37.91,
+    "y": 33.98,
+    "d": 1.15
+   },
+   {
+    "type": "sensor",
+    "x": 32.12,
+    "y": 37.48,
+    "d": 6.9,
+    "note": "LiDAR position mirrored from flash (not dimensioned by Apple)"
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 4.1899999999999995,
+    "y": 4.1899999999999995,
+    "w": 37.93,
+    "h": 39.42,
+    "r": 10.6204
+   }
+  ],
+  "colors": [
+   {
+    "name": "Deep Purple",
+    "hex": "#433b4a",
+    "swatchApple": "#594f63",
+    "back": "#433b4a",
+    "plateau": "#4c4659",
+    "frame": "#433b4a",
+    "fit": {
+     "back": "#4c4552",
+     "plateau": "#595565"
+    },
+    "tex": "tex/14-pro/deep-purple.jpg"
+   },
+   {
+    "name": "Gold",
+    "hex": "#f3e5ca",
+    "swatchApple": "#f4e8ce",
+    "back": "#f3e5ca",
+    "plateau": "#e8ddc8",
+    "frame": "#f3e5ca",
+    "fit": {
+     "back": "#fff2d5",
+     "plateau": "#eee3ce"
+    },
+    "tex": "tex/14-pro/gold.jpg"
+   },
+   {
+    "name": "Silver",
+    "hex": "#f0f1f3",
+    "swatchApple": "#f0f2f2",
+    "back": "#f0f1f3",
+    "plateau": "#e3e4e6",
+    "frame": "#f0f1f3",
+    "fit": {
+     "back": "#fdfeff",
+     "plateau": "#e8e9eb"
+    },
+    "tex": "tex/14-pro/silver.jpg"
+   },
+   {
+    "name": "Space Black",
+    "hex": "#343331",
+    "swatchApple": "#403e3d",
+    "back": "#343331",
+    "plateau": "#3b3937",
+    "frame": "#343331",
+    "fit": {
+     "back": "#3f3f3d",
+     "plateau": "#4c4a49"
+    },
+    "tex": "tex/14-pro/space-black.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "steel",
+   "back": "matte",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "switch",
+    "a0": 27.18,
+    "a1": 35.1,
+    "bumps": [
+     [
+      28.18,
+      34.1
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 45.39,
+    "a1": 65.69,
+    "bumps": [
+     [
+      46.39,
+      64.69
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 13.14,
+    "a1": 53.89,
+    "port": {
+     "c": 35.77,
+     "w": 7.6,
+     "h": 2.2
+    },
+    "grille": [
+     14.64,
+     52.39
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 37.69,
+    "a1": 65.69,
+    "bumps": [
+     [
+      38.69,
+      50.49
+     ],
+     [
+      52.89,
+      64.69
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "14-pro-max",
+  "name": "iPhone 14 Pro Max",
+  "W": 77.6,
+  "H": 160.7,
+  "D": 7.85,
+  "corner": 15.55,
+  "n": 3.0,
+  "area": [
+   104,
+   184
+  ],
+  "case": [
+   82.04,
+   165.02
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 2.19,
+   "y": 2.19,
+   "w": 41.93,
+   "h": 43.42,
+   "r": 11.740400000000001
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 14.28,
+    "y": 14.28,
+    "d": 15.61
+   },
+   {
+    "type": "lens",
+    "x": 14.28,
+    "y": 33.52,
+    "d": 15.61
+   },
+   {
+    "type": "lens",
+    "x": 32.12,
+    "y": 23.9,
+    "d": 15.61
+   },
+   {
+    "type": "flash",
+    "x": 32.12,
+    "y": 10.32,
+    "d": 6.9
+   },
+   {
+    "type": "mic",
+    "x": 37.91,
+    "y": 33.98,
+    "d": 1.15
+   },
+   {
+    "type": "sensor",
+    "x": 32.12,
+    "y": 37.48,
+    "d": 6.9,
+    "note": "LiDAR position mirrored from flash (not dimensioned by Apple)"
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 4.1899999999999995,
+    "y": 4.1899999999999995,
+    "w": 37.93,
+    "h": 39.42,
+    "r": 10.6204
+   }
+  ],
+  "colors": [
+   {
+    "name": "Deep Purple",
+    "hex": "#433b4a",
+    "swatchApple": "#594f63",
+    "back": "#433b4a",
+    "plateau": "#4d475a",
+    "frame": "#433b4a",
+    "fit": {
+     "back": "#4c4652",
+     "plateau": "#5a5565"
+    },
+    "tex": "tex/14-pro-max/deep-purple.jpg"
+   },
+   {
+    "name": "Gold",
+    "hex": "#f3e5ca",
+    "swatchApple": "#f4e8ce",
+    "back": "#f3e5ca",
+    "plateau": "#e8ddc7",
+    "frame": "#f3e5ca",
+    "fit": {
+     "back": "#fff2d5",
+     "plateau": "#eee3cd"
+    },
+    "tex": "tex/14-pro-max/gold.jpg"
+   },
+   {
+    "name": "Silver",
+    "hex": "#f0f1f3",
+    "swatchApple": "#f0f2f2",
+    "back": "#f0f1f3",
+    "plateau": "#e3e4e5",
+    "frame": "#f0f1f3",
+    "fit": {
+     "back": "#fdfeff",
+     "plateau": "#e8e9ea"
+    },
+    "tex": "tex/14-pro-max/silver.jpg"
+   },
+   {
+    "name": "Space Black",
+    "hex": "#343331",
+    "swatchApple": "#403e3d",
+    "back": "#343331",
+    "plateau": "#3b3937",
+    "frame": "#343331",
+    "fit": {
+     "back": "#403f3d",
+     "plateau": "#4c4b49"
+    },
+    "tex": "tex/14-pro-max/space-black.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "steel",
+   "back": "matte",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "switch",
+    "a0": 27.18,
+    "a1": 35.1,
+    "bumps": [
+     [
+      28.18,
+      34.1
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 45.39,
+    "a1": 65.69,
+    "bumps": [
+     [
+      46.39,
+      64.69
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 13.93,
+    "a1": 59.19,
+    "port": {
+     "c": 38.81,
+     "w": 7.6,
+     "h": 2.2
+    },
+    "grille": [
+     15.43,
+     57.69
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 37.69,
+    "a1": 65.69,
+    "bumps": [
+     [
+      38.69,
+      50.49
+     ],
+     [
+      52.89,
+      64.69
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "15",
+  "name": "iPhone 15",
+  "W": 71.6,
+  "H": 147.6,
+  "D": 7.8,
+  "corner": 17.4,
+  "n": 3.0,
+  "area": [
+   98,
+   176
+  ],
+  "case": [
+   74.0,
+   150.03
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 1.22,
+   "y": 1.22,
+   "w": 35.93,
+   "h": 35.93,
+   "r": 10.060400000000001
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 12.73,
+    "y": 12.73,
+    "d": 15.07
+   },
+   {
+    "type": "lens",
+    "x": 25.64,
+    "y": 25.64,
+    "d": 15.07
+   },
+   {
+    "type": "flash",
+    "x": 27.32,
+    "y": 11.06,
+    "d": 6.28
+   },
+   {
+    "type": "mic",
+    "x": 11.47,
+    "y": 26.9,
+    "d": 2.1
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 3.2199999999999998,
+    "y": 3.2199999999999998,
+    "w": 31.93,
+    "h": 31.93,
+    "r": 8.9404
+   }
+  ],
+  "colors": [
+   {
+    "name": "Pink",
+    "hex": "#ffe6e7",
+    "swatchApple": "#e3c8ca",
+    "back": "#ffe6e7",
+    "plateau": "#f2c4cb",
+    "frame": "#ffe6e7",
+    "fit": {
+     "back": "#fff3f4",
+     "plateau": "#ffd1d9"
+    },
+    "tex": "tex/15/pink.jpg"
+   },
+   {
+    "name": "Yellow",
+    "hex": "#fefae1",
+    "swatchApple": "#e6e0c1",
+    "back": "#fefae1",
+    "plateau": "#eee6c2",
+    "frame": "#fefae1",
+    "fit": {
+     "back": "#ffffed",
+     "plateau": "#f9f1cd"
+    },
+    "tex": "tex/15/yellow.jpg"
+   },
+   {
+    "name": "Green",
+    "hex": "#f4f8e9",
+    "swatchApple": "#cad4c5",
+    "back": "#f4f8e9",
+    "plateau": "#c6d6bb",
+    "frame": "#f4f8e9",
+    "fit": {
+     "back": "#fffff6",
+     "plateau": "#cbdbc1"
+    },
+    "tex": "tex/15/green.jpg"
+   },
+   {
+    "name": "Blue",
+    "hex": "#f4f8f9",
+    "swatchApple": "#ced5d9",
+    "back": "#f4f8f9",
+    "plateau": "#d6dfe4",
+    "frame": "#f4f8f9",
+    "fit": {
+     "back": "#ffffff",
+     "plateau": "#dbe4e9"
+    },
+    "tex": "tex/15/blue.jpg"
+   },
+   {
+    "name": "Black",
+    "hex": "#4c4d4f",
+    "swatchApple": "#35393b",
+    "back": "#4c4d4f",
+    "plateau": "#22292b",
+    "frame": "#4c4d4f",
+    "fit": {
+     "back": "#535456",
+     "plateau": "#373c3d"
+    },
+    "tex": "tex/15/black.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "alu",
+   "back": "matte",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "switch",
+    "a0": 28.87,
+    "a1": 36.79,
+    "bumps": [
+     [
+      29.87,
+      35.79
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 43.52,
+    "a1": 63.22,
+    "bumps": [
+     [
+      44.52,
+      62.22
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 13.55,
+    "a1": 53.51,
+    "port": {
+     "c": 35.79,
+     "w": 8.6,
+     "h": 2.9
+    },
+    "grille": [
+     15.05,
+     52.01
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 39.67,
+    "a1": 67.07,
+    "bumps": [
+     [
+      40.67,
+      51.87
+     ],
+     [
+      54.87,
+      66.07
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "15-plus",
+  "name": "iPhone 15 Plus",
+  "W": 77.8,
+  "H": 160.9,
+  "D": 7.8,
+  "corner": 17.4,
+  "n": 3.0,
+  "area": [
+   104,
+   190
+  ],
+  "case": [
+   80.2,
+   163.3
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 1.22,
+   "y": 1.22,
+   "w": 35.93,
+   "h": 35.93,
+   "r": 10.060400000000001
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 12.73,
+    "y": 12.73,
+    "d": 15.07
+   },
+   {
+    "type": "lens",
+    "x": 25.64,
+    "y": 25.64,
+    "d": 15.07
+   },
+   {
+    "type": "flash",
+    "x": 27.32,
+    "y": 11.06,
+    "d": 6.28
+   },
+   {
+    "type": "mic",
+    "x": 11.47,
+    "y": 26.9,
+    "d": 2.1
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 3.2199999999999998,
+    "y": 3.2199999999999998,
+    "w": 31.93,
+    "h": 31.93,
+    "r": 8.9404
+   }
+  ],
+  "colors": [
+   {
+    "name": "Pink",
+    "hex": "#ffe5e6",
+    "swatchApple": "#e3c8ca",
+    "back": "#ffe5e6",
+    "plateau": "#f3c4cc",
+    "frame": "#ffe5e6",
+    "fit": {
+     "back": "#fff2f3",
+     "plateau": "#ffd1da"
+    },
+    "tex": "tex/15-plus/pink.jpg"
+   },
+   {
+    "name": "Yellow",
+    "hex": "#fefae1",
+    "swatchApple": "#e6e0c1",
+    "back": "#fefae1",
+    "plateau": "#efe6c2",
+    "frame": "#fefae1",
+    "fit": {
+     "back": "#ffffee",
+     "plateau": "#fcf2cd"
+    },
+    "tex": "tex/15-plus/yellow.jpg"
+   },
+   {
+    "name": "Green",
+    "hex": "#f4f8e9",
+    "swatchApple": "#cad4c5",
+    "back": "#f4f8e9",
+    "plateau": "#c7d6bc",
+    "frame": "#f4f8e9",
+    "fit": {
+     "back": "#fffff6",
+     "plateau": "#ccdbc1"
+    },
+    "tex": "tex/15-plus/green.jpg"
+   },
+   {
+    "name": "Blue",
+    "hex": "#f4f8f9",
+    "swatchApple": "#ced5d9",
+    "back": "#f4f8f9",
+    "plateau": "#d7e1e5",
+    "frame": "#f4f8f9",
+    "fit": {
+     "back": "#ffffff",
+     "plateau": "#dce6ea"
+    },
+    "tex": "tex/15-plus/blue.jpg"
+   },
+   {
+    "name": "Black",
+    "hex": "#4b4c4e",
+    "swatchApple": "#35393b",
+    "back": "#4b4c4e",
+    "plateau": "#22292c",
+    "frame": "#4b4c4e",
+    "fit": {
+     "back": "#535455",
+     "plateau": "#373c3e"
+    },
+    "tex": "tex/15-plus/black.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "alu",
+   "back": "matte",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "switch",
+    "a0": 27.98,
+    "a1": 35.9,
+    "bumps": [
+     [
+      28.98,
+      34.9
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 42.64,
+    "a1": 62.34,
+    "bumps": [
+     [
+      43.64,
+      61.34
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 14.43,
+    "a1": 58.91,
+    "port": {
+     "c": 38.92,
+     "w": 8.6,
+     "h": 2.9
+    },
+    "grille": [
+     15.93,
+     57.41
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 38.79,
+    "a1": 66.19,
+    "bumps": [
+     [
+      39.79,
+      50.99
+     ],
+     [
+      53.99,
+      65.19
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "15-pro",
+  "name": "iPhone 15 Pro",
+  "W": 70.6,
+  "H": 146.6,
+  "D": 8.25,
+  "corner": 17.24,
+  "n": 3.0,
+  "area": [
+   98,
+   176
+  ],
+  "case": [
+   74.0,
+   150.03
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 1.04,
+   "y": 1.04,
+   "w": 44.18,
+   "h": 45.5,
+   "r": 12.370400000000002
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 14.17,
+    "y": 14.17,
+    "d": 16.2
+   },
+   {
+    "type": "lens",
+    "x": 14.17,
+    "y": 33.41,
+    "d": 16.2
+   },
+   {
+    "type": "lens",
+    "x": 32.16,
+    "y": 23.79,
+    "d": 16.2
+   },
+   {
+    "type": "flash",
+    "x": 32.16,
+    "y": 10.22,
+    "d": 6.92
+   },
+   {
+    "type": "mic",
+    "x": 37.95,
+    "y": 33.86,
+    "d": 0.75
+   },
+   {
+    "type": "sensor",
+    "x": 32.16,
+    "y": 37.36,
+    "d": 6.92,
+    "note": "LiDAR position mirrored from flash (not dimensioned by Apple)"
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 3.04,
+    "y": 3.04,
+    "w": 40.18,
+    "h": 41.5,
+    "r": 11.2504
+   }
+  ],
+  "colors": [
+   {
+    "name": "Natural Titanium",
+    "hex": "#9a9692",
+    "swatchApple": "#837f7d",
+    "back": "#9a9692",
+    "plateau": "#a7a49c",
+    "frame": "#9a9692",
+    "fit": {
+     "back": "#9b9793",
+     "plateau": "#adaaa3"
+    },
+    "tex": "tex/15-pro/natural-titanium.jpg"
+   },
+   {
+    "name": "Blue Titanium",
+    "hex": "#494c53",
+    "swatchApple": "#2f4452",
+    "back": "#494c53",
+    "plateau": "#2a3341",
+    "frame": "#494c53",
+    "fit": {
+     "back": "#515359",
+     "plateau": "#3f4550"
+    },
+    "tex": "tex/15-pro/blue-titanium.jpg"
+   },
+   {
+    "name": "White Titanium",
+    "hex": "#e7e4dd",
+    "swatchApple": "#dddddd",
+    "back": "#e7e4dd",
+    "plateau": "#dad9d3",
+    "frame": "#e7e4dd",
+    "fit": {
+     "back": "#e6e3dc",
+     "plateau": "#dfded8"
+    },
+    "tex": "tex/15-pro/white-titanium.jpg"
+   },
+   {
+    "name": "Black Titanium",
+    "hex": "#434240",
+    "swatchApple": "#1b1b1b",
+    "back": "#434240",
+    "plateau": "#323233",
+    "frame": "#434240",
+    "fit": {
+     "back": "#4c4b49",
+     "plateau": "#454546"
+    },
+    "tex": "tex/15-pro/black-titanium.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "ti",
+   "back": "matte",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 27.65,
+    "a1": 35.69,
+    "bumps": [
+     [
+      28.65,
+      34.69
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 46.32,
+    "a1": 66.02,
+    "bumps": [
+     [
+      47.32,
+      65.02
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 13.58,
+    "a1": 52.51,
+    "port": {
+     "c": 35.3,
+     "w": 8.6,
+     "h": 2.9
+    },
+    "grille": [
+     15.08,
+     51.01
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 38.62,
+    "a1": 66.02,
+    "bumps": [
+     [
+      39.62,
+      50.82
+     ],
+     [
+      53.82,
+      65.02
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "15-pro-max",
+  "name": "iPhone 15 Pro Max",
+  "W": 76.7,
+  "H": 159.9,
+  "D": 8.25,
+  "corner": 17.24,
+  "n": 3.0,
+  "area": [
+   104,
+   190
+  ],
+  "case": [
+   80.01,
+   162.3
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 1.04,
+   "y": 1.04,
+   "w": 44.18,
+   "h": 45.5,
+   "r": 12.370400000000002
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 14.17,
+    "y": 14.17,
+    "d": 16.2
+   },
+   {
+    "type": "lens",
+    "x": 14.17,
+    "y": 33.41,
+    "d": 16.2
+   },
+   {
+    "type": "lens",
+    "x": 32.16,
+    "y": 23.79,
+    "d": 16.2
+   },
+   {
+    "type": "flash",
+    "x": 32.16,
+    "y": 10.22,
+    "d": 6.9
+   },
+   {
+    "type": "mic",
+    "x": 37.95,
+    "y": 33.86,
+    "d": 0.75
+   },
+   {
+    "type": "sensor",
+    "x": 32.16,
+    "y": 37.36,
+    "d": 6.9,
+    "note": "LiDAR position mirrored from flash (not dimensioned by Apple)"
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 3.04,
+    "y": 3.04,
+    "w": 40.18,
+    "h": 41.5,
+    "r": 11.2504
+   }
+  ],
+  "colors": [
+   {
+    "name": "Natural Titanium",
+    "hex": "#9b9691",
+    "swatchApple": "#837f7d",
+    "back": "#9b9691",
+    "plateau": "#a7a39c",
+    "frame": "#9b9691",
+    "fit": {
+     "back": "#9c9793",
+     "plateau": "#ada9a2"
+    },
+    "tex": "tex/15-pro-max/natural-titanium.jpg"
+   },
+   {
+    "name": "Blue Titanium",
+    "hex": "#494c53",
+    "swatchApple": "#2f4452",
+    "back": "#494c53",
+    "plateau": "#2a3341",
+    "frame": "#494c53",
+    "fit": {
+     "back": "#51545a",
+     "plateau": "#3e454f"
+    },
+    "tex": "tex/15-pro-max/blue-titanium.jpg"
+   },
+   {
+    "name": "White Titanium",
+    "hex": "#e7e5de",
+    "swatchApple": "#dddddd",
+    "back": "#e7e5de",
+    "plateau": "#dad9d3",
+    "frame": "#e7e5de",
+    "fit": {
+     "back": "#e6e4dd",
+     "plateau": "#dfded8"
+    },
+    "tex": "tex/15-pro-max/white-titanium.jpg"
+   },
+   {
+    "name": "Black Titanium",
+    "hex": "#444341",
+    "swatchApple": "#1b1b1b",
+    "back": "#444341",
+    "plateau": "#323334",
+    "frame": "#444341",
+    "fit": {
+     "back": "#4d4c4a",
+     "plateau": "#454646"
+    },
+    "tex": "tex/15-pro-max/black-titanium.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "ti",
+   "back": "matte",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 27.65,
+    "a1": 35.69,
+    "bumps": [
+     [
+      28.65,
+      34.69
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 46.32,
+    "a1": 66.02,
+    "bumps": [
+     [
+      47.32,
+      65.02
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 14.36,
+    "a1": 57.8,
+    "port": {
+     "c": 38.33,
+     "w": 8.6,
+     "h": 2.9
+    },
+    "grille": [
+     15.86,
+     56.3
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 38.62,
+    "a1": 66.02,
+    "bumps": [
+     [
+      39.62,
+      50.82
+     ],
+     [
+      53.82,
+      65.02
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "16",
+  "name": "iPhone 16",
+  "W": 71.6,
+  "H": 147.6,
+  "D": 7.8,
+  "corner": 17.4,
+  "n": 3.0,
+  "area": [
+   100,
+   172
+  ],
+  "case": [
+   74.0,
+   150.0
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 1.09,
+   "y": 1.25,
+   "w": 25.07,
+   "h": 42.47,
+   "r": 12.535
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 13.62,
+    "y": 13.62,
+    "d": 16.0
+   },
+   {
+    "type": "lens",
+    "x": 13.62,
+    "y": 31.34,
+    "d": 16.0
+   },
+   {
+    "type": "flash",
+    "x": 30.01,
+    "y": 22.48,
+    "d": 6.28
+   },
+   {
+    "type": "mic",
+    "x": 20.54,
+    "y": 22.48,
+    "d": 1.0
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 3.09,
+    "y": 3.25,
+    "w": 21.07,
+    "h": 38.47,
+    "r": 10.535
+   },
+   {
+    "kind": "c",
+    "x": 30.01,
+    "y": 22.48,
+    "r": 3.9400000000000004
+   }
+  ],
+  "colors": [
+   {
+    "name": "Ultramarine",
+    "hex": "#869ae3",
+    "swatchApple": "#9aadf6",
+    "back": "#869ae3",
+    "plateau": "#4d52da",
+    "frame": "#869ae3",
+    "fit": {
+     "back": "#889be1",
+     "plateau": "#5a5fdf"
+    },
+    "tex": "tex/16/ultramarine.jpg"
+   },
+   {
+    "name": "Teal",
+    "hex": "#a0cac8",
+    "swatchApple": "#b0d4d2",
+    "back": "#a0cac8",
+    "plateau": "#53818b",
+    "frame": "#a0cac8",
+    "fit": {
+     "back": "#a1c9c7",
+     "plateau": "#5f8992"
+    },
+    "tex": "tex/16/teal.jpg"
+   },
+   {
+    "name": "Pink",
+    "hex": "#eda1d1",
+    "swatchApple": "#f2adda",
+    "back": "#eda1d1",
+    "plateau": "#cb67a8",
+    "frame": "#eda1d1",
+    "fit": {
+     "back": "#f0a5d4",
+     "plateau": "#d071ae"
+    },
+    "tex": "tex/16/pink.jpg"
+   },
+   {
+    "name": "White",
+    "hex": "#f7f6f4",
+    "swatchApple": "#fafafa",
+    "back": "#f7f6f4",
+    "plateau": "#e0e0de",
+    "frame": "#f7f6f4",
+    "fit": {
+     "back": "#ffffff",
+     "plateau": "#e5e5e3"
+    },
+    "tex": "tex/16/white.jpg"
+   },
+   {
+    "name": "Black",
+    "hex": "#3e3f41",
+    "swatchApple": "#3c4042",
+    "back": "#3e3f41",
+    "plateau": "#2b2c2d",
+    "frame": "#3e3f41",
+    "fit": {
+     "back": "#48484a",
+     "plateau": "#404041"
+    },
+    "tex": "tex/16/black.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "alu",
+   "back": "matte",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 29.63,
+    "a1": 38.53,
+    "bumps": [
+     [
+      30.63,
+      37.53
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 45.48,
+    "a1": 65.18,
+    "bumps": [
+     [
+      46.48,
+      64.18
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "camctl",
+    "a0": 86.68,
+    "a1": 105.78,
+    "bumps": [
+     [
+      87.68,
+      104.78
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 13.71,
+    "a1": 53.35,
+    "port": {
+     "c": 35.79,
+     "w": 8.6,
+     "h": 2.9
+    },
+    "grille": [
+     15.21,
+     51.85
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 41.63,
+    "a1": 69.03,
+    "bumps": [
+     [
+      42.63,
+      53.83
+     ],
+     [
+      56.83,
+      68.03
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "16-plus",
+  "name": "iPhone 16 Plus",
+  "W": 77.8,
+  "H": 160.9,
+  "D": 7.8,
+  "corner": 17.4,
+  "n": 3.0,
+  "area": [
+   106,
+   188
+  ],
+  "case": [
+   80.2,
+   163.3
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 1.09,
+   "y": 1.25,
+   "w": 25.07,
+   "h": 42.47,
+   "r": 12.535
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 13.62,
+    "y": 13.62,
+    "d": 16.0
+   },
+   {
+    "type": "lens",
+    "x": 13.62,
+    "y": 31.34,
+    "d": 16.0
+   },
+   {
+    "type": "flash",
+    "x": 30.01,
+    "y": 22.48,
+    "d": 6.28
+   },
+   {
+    "type": "mic",
+    "x": 20.55,
+    "y": 22.48,
+    "d": 1.0
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 3.09,
+    "y": 3.25,
+    "w": 21.07,
+    "h": 38.47,
+    "r": 10.535
+   },
+   {
+    "kind": "c",
+    "x": 30.01,
+    "y": 22.48,
+    "r": 3.9400000000000004
+   }
+  ],
+  "colors": [
+   {
+    "name": "Ultramarine",
+    "hex": "#879be3",
+    "swatchApple": "#9aadf6",
+    "back": "#879be3",
+    "plateau": "#4e52da",
+    "frame": "#879be3",
+    "fit": {
+     "back": "#899ce1",
+     "plateau": "#5b5edf"
+    },
+    "tex": "tex/16-plus/ultramarine.jpg"
+   },
+   {
+    "name": "Teal",
+    "hex": "#a0cac8",
+    "swatchApple": "#b0d4d2",
+    "back": "#a0cac8",
+    "plateau": "#53808a",
+    "frame": "#a0cac8",
+    "fit": {
+     "back": "#a1c9c7",
+     "plateau": "#5f8891"
+    },
+    "tex": "tex/16-plus/teal.jpg"
+   },
+   {
+    "name": "Pink",
+    "hex": "#eda1d1",
+    "swatchApple": "#f2adda",
+    "back": "#eda1d1",
+    "plateau": "#cc66a8",
+    "frame": "#eda1d1",
+    "fit": {
+     "back": "#f0a5d4",
+     "plateau": "#d170ae"
+    },
+    "tex": "tex/16-plus/pink.jpg"
+   },
+   {
+    "name": "White",
+    "hex": "#f7f6f4",
+    "swatchApple": "#fafafa",
+    "back": "#f7f6f4",
+    "plateau": "#e0e0de",
+    "frame": "#f7f6f4",
+    "fit": {
+     "back": "#ffffff",
+     "plateau": "#e5e5e3"
+    },
+    "tex": "tex/16-plus/white.jpg"
+   },
+   {
+    "name": "Black",
+    "hex": "#3e3f41",
+    "swatchApple": "#3c4042",
+    "back": "#3e3f41",
+    "plateau": "#2b2c2d",
+    "frame": "#3e3f41",
+    "fit": {
+     "back": "#48494a",
+     "plateau": "#3f4041"
+    },
+    "tex": "tex/16-plus/black.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "alu",
+   "back": "matte",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 29.63,
+    "a1": 38.53,
+    "bumps": [
+     [
+      30.63,
+      37.53
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 45.48,
+    "a1": 65.18,
+    "bumps": [
+     [
+      46.48,
+      64.18
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "camctl",
+    "a0": 99.93,
+    "a1": 119.03,
+    "bumps": [
+     [
+      100.93,
+      118.03
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 14.19,
+    "a1": 59.14,
+    "port": {
+     "c": 38.92,
+     "w": 8.6,
+     "h": 2.9
+    },
+    "grille": [
+     15.69,
+     57.64
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 41.63,
+    "a1": 69.03,
+    "bumps": [
+     [
+      42.63,
+      53.83
+     ],
+     [
+      56.83,
+      68.03
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "16-pro",
+  "name": "iPhone 16 Pro",
+  "W": 71.5,
+  "H": 149.6,
+  "D": 8.25,
+  "corner": 19.23,
+  "n": 3.0,
+  "area": [
+   100,
+   172
+  ],
+  "case": [
+   73.9,
+   152.0
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 1.04,
+   "y": 1.04,
+   "w": 44.18,
+   "h": 45.5,
+   "r": 12.370400000000002
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 14.17,
+    "y": 14.17,
+    "d": 16.2
+   },
+   {
+    "type": "lens",
+    "x": 14.17,
+    "y": 33.41,
+    "d": 16.2
+   },
+   {
+    "type": "lens",
+    "x": 32.16,
+    "y": 23.79,
+    "d": 16.2
+   },
+   {
+    "type": "flash",
+    "x": 32.16,
+    "y": 10.22,
+    "d": 6.92
+   },
+   {
+    "type": "mic",
+    "x": 38.0,
+    "y": 34.14,
+    "d": 0.75
+   },
+   {
+    "type": "sensor",
+    "x": 32.16,
+    "y": 37.36,
+    "d": 6.92,
+    "note": "LiDAR position mirrored from flash (not dimensioned by Apple)"
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 3.04,
+    "y": 3.04,
+    "w": 40.18,
+    "h": 41.5,
+    "r": 11.2504
+   }
+  ],
+  "colors": [
+   {
+    "name": "Desert Titanium",
+    "hex": "#cdbcad",
+    "swatchApple": "#bfa48f",
+    "back": "#cdbcad",
+    "plateau": "#e2d2c7",
+    "frame": "#cdbcad",
+    "fit": {
+     "back": "#ccbcad",
+     "plateau": "#e7d7cc"
+    },
+    "tex": "tex/16-pro/desert-titanium.jpg"
+   },
+   {
+    "name": "Natural Titanium",
+    "hex": "#b6b1ab",
+    "swatchApple": "#c2bcb2",
+    "back": "#b6b1ab",
+    "plateau": "#d2cdc6",
+    "frame": "#b6b1ab",
+    "fit": {
+     "back": "#b6b1ab",
+     "plateau": "#d7d2cb"
+    },
+    "tex": "tex/16-pro/natural-titanium.jpg"
+   },
+   {
+    "name": "White Titanium",
+    "hex": "#e6e6e4",
+    "swatchApple": "#f2f1ed",
+    "back": "#e6e6e4",
+    "plateau": "#e7e7e7",
+    "frame": "#e6e6e4",
+    "fit": {
+     "back": "#e5e5e3",
+     "plateau": "#ececec"
+    },
+    "tex": "tex/16-pro/white-titanium.jpg"
+   },
+   {
+    "name": "Black Titanium",
+    "hex": "#434343",
+    "swatchApple": "#3c3c3d",
+    "back": "#434343",
+    "plateau": "#2b2b2b",
+    "frame": "#434343",
+    "fit": {
+     "back": "#4c4c4c",
+     "plateau": "#404040"
+    },
+    "tex": "tex/16-pro/black-titanium.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "ti",
+   "back": "matte",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 29.63,
+    "a1": 38.53,
+    "bumps": [
+     [
+      30.63,
+      37.53
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 45.48,
+    "a1": 65.18,
+    "bumps": [
+     [
+      46.48,
+      64.18
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "camctl",
+    "a0": 88.64,
+    "a1": 107.74,
+    "bumps": [
+     [
+      89.64,
+      106.74
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 13.75,
+    "a1": 53.3,
+    "port": {
+     "c": 35.78,
+     "w": 8.6,
+     "h": 2.9
+    },
+    "grille": [
+     15.25,
+     51.8
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 41.63,
+    "a1": 69.03,
+    "bumps": [
+     [
+      42.63,
+      53.83
+     ],
+     [
+      56.83,
+      68.03
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "16-pro-max",
+  "name": "iPhone 16 Pro Max",
+  "W": 77.6,
+  "H": 163.0,
+  "D": 8.25,
+  "corner": 19.2,
+  "n": 3.0,
+  "area": [
+   106,
+   188
+  ],
+  "case": [
+   80.0,
+   165.4
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 1.04,
+   "y": 1.04,
+   "w": 44.18,
+   "h": 45.5,
+   "r": 12.370400000000002
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 14.17,
+    "y": 14.17,
+    "d": 16.2
+   },
+   {
+    "type": "lens",
+    "x": 14.17,
+    "y": 33.41,
+    "d": 16.2
+   },
+   {
+    "type": "lens",
+    "x": 32.16,
+    "y": 23.79,
+    "d": 16.2
+   },
+   {
+    "type": "flash",
+    "x": 32.16,
+    "y": 10.22,
+    "d": 6.92
+   },
+   {
+    "type": "mic",
+    "x": 38.0,
+    "y": 34.14,
+    "d": 0.75
+   },
+   {
+    "type": "sensor",
+    "x": 32.16,
+    "y": 37.36,
+    "d": 6.92,
+    "note": "LiDAR position mirrored from flash (not dimensioned by Apple)"
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 3.04,
+    "y": 3.04,
+    "w": 40.18,
+    "h": 41.5,
+    "r": 11.2504
+   }
+  ],
+  "colors": [
+   {
+    "name": "Desert Titanium",
+    "hex": "#cfbeae",
+    "swatchApple": "#bfa48f",
+    "back": "#cfbeae",
+    "plateau": "#e2d2c7",
+    "frame": "#cfbeae",
+    "fit": {
+     "back": "#cebeae",
+     "plateau": "#e7d7cc"
+    },
+    "tex": "tex/16-pro-max/desert-titanium.jpg"
+   },
+   {
+    "name": "Natural Titanium",
+    "hex": "#b8b3ad",
+    "swatchApple": "#c2bcb2",
+    "back": "#b8b3ad",
+    "plateau": "#d2cdc6",
+    "frame": "#b8b3ad",
+    "fit": {
+     "back": "#b8b3ad",
+     "plateau": "#d7d2cb"
+    },
+    "tex": "tex/16-pro-max/natural-titanium.jpg"
+   },
+   {
+    "name": "White Titanium",
+    "hex": "#e6e6e4",
+    "swatchApple": "#f2f1ed",
+    "back": "#e6e6e4",
+    "plateau": "#e7e7e7",
+    "frame": "#e6e6e4",
+    "fit": {
+     "back": "#e5e5e3",
+     "plateau": "#ececec"
+    },
+    "tex": "tex/16-pro-max/white-titanium.jpg"
+   },
+   {
+    "name": "Black Titanium",
+    "hex": "#434343",
+    "swatchApple": "#3c3c3d",
+    "back": "#434343",
+    "plateau": "#292929",
+    "frame": "#434343",
+    "fit": {
+     "back": "#4c4c4c",
+     "plateau": "#3e3e3e"
+    },
+    "tex": "tex/16-pro-max/black-titanium.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "ti",
+   "back": "matte",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 29.63,
+    "a1": 38.53,
+    "bumps": [
+     [
+      30.63,
+      37.53
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 45.48,
+    "a1": 65.18,
+    "bumps": [
+     [
+      46.48,
+      64.18
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "camctl",
+    "a0": 102.07,
+    "a1": 121.17,
+    "bumps": [
+     [
+      103.07,
+      120.17
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 14.13,
+    "a1": 58.99,
+    "port": {
+     "c": 38.81,
+     "w": 8.6,
+     "h": 2.9
+    },
+    "grille": [
+     15.63,
+     57.49
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 41.63,
+    "a1": 69.03,
+    "bumps": [
+     [
+      42.63,
+      53.83
+     ],
+     [
+      56.83,
+      68.03
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "16e",
+  "name": "iPhone 16e",
+  "W": 71.5,
+  "H": 146.7,
+  "D": 7.8,
+  "corner": 16.14,
+  "n": 3.0,
+  "area": [
+   102,
+   172
+  ],
+  "case": [
+   75.35,
+   150.37
+  ],
+  "templateExact": true,
+  "plateau": null,
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 13.32,
+    "y": 13.32,
+    "d": 14.97
+   },
+   {
+    "type": "mic",
+    "x": 24.3,
+    "y": 13.32,
+    "d": 1.3
+   },
+   {
+    "type": "flash",
+    "x": 29.68,
+    "y": 13.32,
+    "d": 3.75
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 4.635,
+    "y": 4.635,
+    "w": 28.119999999999997,
+    "h": 17.369999999999997,
+    "r": 8.684999999999999
+   }
+  ],
+  "colors": [
+   {
+    "name": "White",
+    "hex": "#f6f6f4",
+    "swatchApple": "#fafafa",
+    "back": "#f6f6f4",
+    "plateau": "#fafaf8",
+    "frame": "#f6f6f4",
+    "fit": {
+     "back": "#ffffff"
+    },
+    "tex": "tex/16e/white.jpg"
+   },
+   {
+    "name": "Black",
+    "hex": "#3c3d3f",
+    "swatchApple": "#3c4042",
+    "back": "#3c3d3f",
+    "plateau": "#4d4e50",
+    "frame": "#3c3d3f",
+    "fit": {
+     "back": "#464748"
+    },
+    "tex": "tex/16e/black.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "alu",
+   "back": "matte",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 26.51,
+    "a1": 36.05,
+    "bumps": [
+     [
+      27.51,
+      35.05
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 42.36,
+    "a1": 62.7,
+    "bumps": [
+     [
+      43.36,
+      61.7
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 12.76,
+    "a1": 54.21,
+    "port": {
+     "c": 35.74,
+     "w": 8.6,
+     "h": 2.9
+    },
+    "grille": [
+     14.26,
+     52.71
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 38.51,
+    "a1": 66.55,
+    "bumps": [
+     [
+      39.51,
+      51.35
+     ],
+     [
+      53.71,
+      65.55
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "17",
+  "name": "iPhone 17",
+  "W": 71.5,
+  "H": 149.6,
+  "D": 7.95,
+  "corner": 19.23,
+  "n": 3.0,
+  "area": [
+   100,
+   172
+  ],
+  "case": [
+   75.18,
+   152.48
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 1.18,
+   "y": 1.34,
+   "w": 24.88,
+   "h": 42.279999999999994,
+   "r": 12.44
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 13.62,
+    "y": 13.62,
+    "d": 16.0
+   },
+   {
+    "type": "lens",
+    "x": 13.62,
+    "y": 31.34,
+    "d": 16.0
+   },
+   {
+    "type": "flash",
+    "x": 30.41,
+    "y": 22.48,
+    "d": 6.28
+   },
+   {
+    "type": "mic",
+    "x": 20.54,
+    "y": 22.48,
+    "d": 1.0
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 3.1799999999999997,
+    "y": 3.34,
+    "w": 20.88,
+    "h": 38.279999999999994,
+    "r": 10.44
+   },
+   {
+    "kind": "c",
+    "x": 30.41,
+    "y": 22.48,
+    "r": 3.9400000000000004
+   }
+  ],
+  "colors": [
+   {
+    "name": "Lavender",
+    "hex": "#ecdff0",
+    "swatchApple": "#dfceea",
+    "back": "#ecdff0",
+    "plateau": "#bba5cd",
+    "frame": "#ecdff0",
+    "fit": {
+     "back": "#f4e6f8",
+     "plateau": "#c1abd2"
+    },
+    "tex": "tex/17/lavender.jpg"
+   },
+   {
+    "name": "Sage",
+    "hex": "#b6c197",
+    "swatchApple": "#a9b689",
+    "back": "#b6c197",
+    "plateau": "#6c8152",
+    "frame": "#b6c197",
+    "fit": {
+     "back": "#b6c098",
+     "plateau": "#75895f"
+    },
+    "tex": "tex/17/sage.jpg"
+   },
+   {
+    "name": "Mist Blue",
+    "hex": "#a9b9d0",
+    "swatchApple": "#96aed1",
+    "back": "#a9b9d0",
+    "plateau": "#637aaf",
+    "frame": "#a9b9d0",
+    "fit": {
+     "back": "#a9b9cf",
+     "plateau": "#6d82b5"
+    },
+    "tex": "tex/17/mist-blue.jpg"
+   },
+   {
+    "name": "White",
+    "hex": "#f7f6f4",
+    "swatchApple": "#f5f5f5",
+    "back": "#f7f6f4",
+    "plateau": "#e0dfde",
+    "frame": "#f7f6f4",
+    "fit": {
+     "back": "#ffffff",
+     "plateau": "#e5e4e3"
+    },
+    "tex": "tex/17/white.jpg"
+   },
+   {
+    "name": "Black",
+    "hex": "#595b5a",
+    "swatchApple": "#353839",
+    "back": "#595b5a",
+    "plateau": "#212227",
+    "frame": "#595b5a",
+    "fit": {
+     "back": "#5f6060",
+     "plateau": "#36373b"
+    },
+    "tex": "tex/17/black.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "alu",
+   "back": "matte",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 29.63,
+    "a1": 38.53,
+    "bumps": [
+     [
+      30.63,
+      37.53
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 45.47,
+    "a1": 65.17,
+    "bumps": [
+     [
+      46.47,
+      64.17
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "camctl",
+    "a0": 88.65,
+    "a1": 107.75,
+    "bumps": [
+     [
+      89.65,
+      106.75
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 13.75,
+    "a1": 53.29,
+    "port": {
+     "c": 35.78,
+     "w": 8.6,
+     "h": 2.9
+    },
+    "grille": [
+     15.25,
+     51.79
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 41.63,
+    "a1": 69.03,
+    "bumps": [
+     [
+      42.63,
+      53.83
+     ],
+     [
+      56.83,
+      68.03
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "air",
+  "name": "iPhone Air",
+  "W": 74.7,
+  "H": 156.2,
+  "D": 5.64,
+  "corner": 19.35,
+  "n": 3.0,
+  "area": [
+   102,
+   180
+  ],
+  "case": [
+   78.06,
+   160.7
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 1.3,
+   "y": 5.379999999999999,
+   "w": 72.10000000000001,
+   "h": 21.82,
+   "r": 6.9824
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 16.29,
+    "y": 16.29,
+    "d": 15.82
+   },
+   {
+    "type": "mic",
+    "x": 51.34,
+    "y": 16.29,
+    "d": 2.3
+   },
+   {
+    "type": "flash",
+    "x": 58.42,
+    "y": 16.29,
+    "d": 6.3
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 7.579999999999998,
+    "y": 7.579999999999998,
+    "w": 61.620000000000005,
+    "h": 17.42,
+    "r": 8.71
+   }
+  ],
+  "colors": [
+   {
+    "name": "Sky Blue",
+    "hex": "#e1eaf1",
+    "swatchApple": "#f0f9ff",
+    "back": "#e1eaf1",
+    "plateau": "#e0ebf1",
+    "frame": "#e1eaf1",
+    "fit": {
+     "back": "#ebf4fb",
+     "plateau": "#effaff"
+    },
+    "tex": "tex/air/sky-blue.jpg"
+   },
+   {
+    "name": "Light Gold",
+    "hex": "#f4f1ea",
+    "swatchApple": "#fffcf5",
+    "back": "#f4f1ea",
+    "plateau": "#f4f2eb",
+    "frame": "#f4f1ea",
+    "fit": {
+     "back": "#fffef7",
+     "plateau": "#fffffa"
+    },
+    "tex": "tex/air/light-gold.jpg"
+   },
+   {
+    "name": "Cloud White",
+    "hex": "#f1f3f2",
+    "swatchApple": "#fcfcfc",
+    "back": "#f1f3f2",
+    "plateau": "#f1f3f2",
+    "frame": "#f1f3f2",
+    "fit": {
+     "back": "#feffff",
+     "plateau": "#ffffff"
+    },
+    "tex": "tex/air/cloud-white.jpg"
+   },
+   {
+    "name": "Space Black",
+    "hex": "#373737",
+    "swatchApple": "#000000",
+    "back": "#373737",
+    "plateau": "#1f2022",
+    "frame": "#373737",
+    "fit": {
+     "back": "#424242",
+     "plateau": "#353637"
+    },
+    "tex": "tex/air/space-black.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "ti",
+   "back": "matte",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 29.63,
+    "a1": 38.53,
+    "bumps": [
+     [
+      30.63,
+      37.53
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 45.43,
+    "a1": 65.23,
+    "bumps": [
+     [
+      46.43,
+      64.23
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "camctl",
+    "a0": 95.22,
+    "a1": 114.32,
+    "bumps": [
+     [
+      96.22,
+      113.32
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 22.84,
+    "a1": 51.86,
+    "port": {
+     "c": 37.35,
+     "w": 8.6,
+     "h": 2.9
+    },
+    "grille": [
+     24.34,
+     50.36
+    ],
+    "mic_only": true
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 41.63,
+    "a1": 69.03,
+    "bumps": [
+     [
+      42.63,
+      53.83
+     ],
+     [
+      56.83,
+      68.03
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "17-pro",
+  "name": "iPhone 17 Pro",
+  "W": 71.9,
+  "H": 150.0,
+  "D": 8.75,
+  "corner": 19.43,
+  "n": 3.0,
+  "area": [
+   100,
+   172
+  ],
+  "case": [
+   75.86,
+   152.99
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 1.3,
+   "y": 3.2699999999999996,
+   "w": 69.30000000000001,
+   "h": 41.44,
+   "r": 13.2608
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 14.37,
+    "y": 14.37,
+    "d": 16.2
+   },
+   {
+    "type": "lens",
+    "x": 14.37,
+    "y": 33.61,
+    "d": 16.2
+   },
+   {
+    "type": "lens",
+    "x": 32.36,
+    "y": 23.99,
+    "d": 16.2
+   },
+   {
+    "type": "flash",
+    "x": 58.03,
+    "y": 13.82,
+    "d": 6.8
+   },
+   {
+    "type": "mic",
+    "x": 58.03,
+    "y": 23.99,
+    "d": 1.05
+   },
+   {
+    "type": "sensor",
+    "x": 58.03,
+    "y": 34.16,
+    "d": 6.65
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 5.469999999999999,
+    "y": 5.469999999999999,
+    "w": 60.93000000000001,
+    "h": 37.04,
+    "r": 8.9
+   }
+  ],
+  "colors": [
+   {
+    "name": "Cosmic Orange",
+    "hex": "#f6995c",
+    "swatchApple": "#f77e2d",
+    "back": "#f47f3f",
+    "plateau": "#f6995c",
+    "frame": "#f6995c",
+    "fit": {
+     "plateau": "#ffa25f"
+    },
+    "tex": "tex/17-pro/cosmic-orange.jpg"
+   },
+   {
+    "name": "Deep Blue",
+    "hex": "#525872",
+    "swatchApple": "#32374a",
+    "back": "#393f4d",
+    "plateau": "#525872",
+    "frame": "#525872",
+    "fit": {
+     "plateau": "#50556e"
+    },
+    "tex": "tex/17-pro/deep-blue.jpg"
+   },
+   {
+    "name": "Silver",
+    "hex": "#e1e1df",
+    "swatchApple": "#f5f5f5",
+    "back": "#ebebe9",
+    "plateau": "#e1e1df",
+    "frame": "#e1e1df",
+    "fit": {
+     "plateau": "#e0e0de"
+    },
+    "tex": "tex/17-pro/silver.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "alu-unibody",
+   "back": "matte",
+   "plateau": "metal"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 29.83,
+    "a1": 38.73,
+    "bumps": [
+     [
+      30.83,
+      37.73
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 45.68,
+    "a1": 65.38,
+    "bumps": [
+     [
+      46.68,
+      64.38
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "camctl",
+    "a0": 88.85,
+    "a1": 107.95,
+    "bumps": [
+     [
+      89.85,
+      106.95
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 13.95,
+    "a1": 58.0,
+    "port": {
+     "c": 35.98,
+     "w": 8.6,
+     "h": 2.9
+    },
+    "grille": [
+     15.45,
+     56.5
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 41.83,
+    "a1": 69.23,
+    "bumps": [
+     [
+      42.83,
+      54.03
+     ],
+     [
+      57.03,
+      68.23
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "17-pro-max",
+  "name": "iPhone 17 Pro Max",
+  "W": 78.0,
+  "H": 163.4,
+  "D": 8.75,
+  "corner": 19.43,
+  "n": 3.0,
+  "area": [
+   106,
+   188
+  ],
+  "case": [
+   82.04,
+   166.37
+  ],
+  "templateExact": true,
+  "plateau": {
+   "x": 1.3,
+   "y": 3.2699999999999996,
+   "w": 75.4,
+   "h": 41.44,
+   "r": 13.2608
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 14.37,
+    "y": 14.37,
+    "d": 16.2
+   },
+   {
+    "type": "lens",
+    "x": 14.37,
+    "y": 33.61,
+    "d": 16.2
+   },
+   {
+    "type": "lens",
+    "x": 32.36,
+    "y": 23.99,
+    "d": 16.2
+   },
+   {
+    "type": "flash",
+    "x": 64.16,
+    "y": 13.82,
+    "d": 6.8
+   },
+   {
+    "type": "mic",
+    "x": 64.16,
+    "y": 23.99,
+    "d": 1.15
+   },
+   {
+    "type": "sensor",
+    "x": 64.16,
+    "y": 34.16,
+    "d": 6.65
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 5.469999999999999,
+    "y": 5.469999999999999,
+    "w": 67.03,
+    "h": 37.04,
+    "r": 8.9
+   }
+  ],
+  "colors": [
+   {
+    "name": "Cosmic Orange",
+    "hex": "#f5965a",
+    "swatchApple": "#f77e2d",
+    "back": "#f37e3e",
+    "plateau": "#f5965a",
+    "frame": "#f5965a",
+    "fit": {
+     "plateau": "#ff9d59"
+    },
+    "tex": "tex/17-pro-max/cosmic-orange.jpg"
+   },
+   {
+    "name": "Deep Blue",
+    "hex": "#50566e",
+    "swatchApple": "#32374a",
+    "back": "#383e4c",
+    "plateau": "#50566e",
+    "frame": "#50566e",
+    "fit": {
+     "plateau": "#4b5167"
+    },
+    "tex": "tex/17-pro-max/deep-blue.jpg"
+   },
+   {
+    "name": "Silver",
+    "hex": "#e0e0de",
+    "swatchApple": "#f5f5f5",
+    "back": "#eaeae8",
+    "plateau": "#e0e0de",
+    "frame": "#e0e0de",
+    "fit": {
+     "plateau": "#dbdbd9"
+    },
+    "tex": "tex/17-pro-max/silver.jpg"
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "alu-unibody",
+   "back": "matte",
+   "plateau": "metal"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 29.83,
+    "a1": 38.73,
+    "bumps": [
+     [
+      30.83,
+      37.73
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 45.68,
+    "a1": 65.38,
+    "bumps": [
+     [
+      46.68,
+      64.38
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "camctl",
+    "a0": 102.27,
+    "a1": 121.37,
+    "bumps": [
+     [
+      103.27,
+      120.37
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 13.93,
+    "a1": 64.09,
+    "port": {
+     "c": 39.01,
+     "w": 8.6,
+     "h": 2.9
+    },
+    "grille": [
+     15.43,
+     62.59
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 41.83,
+    "a1": 69.23,
+    "bumps": [
+     [
+      42.83,
+      54.03
+     ],
+     [
+      57.03,
+      68.23
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "17e",
+  "name": "iPhone 17e",
+  "W": 71.5,
+  "H": 146.7,
+  "D": 7.8,
+  "corner": 16.14,
+  "n": 3.0,
+  "area": [
+   102,
+   172
+  ],
+  "case": [
+   75.35,
+   150.37
+  ],
+  "templateExact": false,
+  "plateau": null,
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 13.32,
+    "y": 13.32,
+    "d": 14.97
+   },
+   {
+    "type": "mic",
+    "x": 24.3,
+    "y": 13.32,
+    "d": 1.3
+   },
+   {
+    "type": "flash",
+    "x": 29.68,
+    "y": 13.32,
+    "d": 3.75
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 4.635,
+    "y": 4.635,
+    "w": 28.119999999999997,
+    "h": 17.369999999999997,
+    "r": 8.684999999999999
+   }
+  ],
+  "colors": [
+   {
+    "name": "Soft Pink",
+    "hex": "#feecea",
+    "swatchApple": "#fce7e6",
+    "back": "#feecea",
+    "plateau": "#fff3f3",
+    "frame": "#feecea",
+    "fit": {
+     "back": "#fff9f7"
+    },
+    "tex": "tex/17e/soft-pink.jpg"
+   },
+   {
+    "name": "White",
+    "hex": "#f6f6f4",
+    "swatchApple": "#fafafa",
+    "back": "#f6f6f4",
+    "plateau": "#fafaf8",
+    "frame": "#f6f6f4",
+    "fit": {
+     "back": "#ffffff"
+    },
+    "tex": "tex/17e/white.jpg"
+   },
+   {
+    "name": "Black",
+    "hex": "#3c3d3f",
+    "swatchApple": "#3c4042",
+    "back": "#3c3d3f",
+    "plateau": "#4d4e50",
+    "frame": "#3c3d3f",
+    "fit": {
+     "back": "#464748"
+    }
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "alu",
+   "back": "matte",
+   "plateau": "gloss"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 26.51,
+    "a1": 36.05,
+    "bumps": [
+     [
+      27.51,
+      35.05
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 42.36,
+    "a1": 62.7,
+    "bumps": [
+     [
+      43.36,
+      61.7
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 12.76,
+    "a1": 54.21,
+    "port": {
+     "c": 35.74,
+     "w": 8.6,
+     "h": 2.9
+    },
+    "grille": [
+     14.26,
+     52.71
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 38.51,
+    "a1": 66.55,
+    "bumps": [
+     [
+      39.51,
+      51.35
+     ],
+     [
+      53.71,
+      65.55
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "18-pro",
+  "name": "iPhone 18 Pro",
+  "W": 71.9,
+  "H": 150.0,
+  "D": 8.75,
+  "corner": 19.43,
+  "n": 3.0,
+  "area": [
+   100,
+   172
+  ],
+  "case": [
+   75.86,
+   152.99
+  ],
+  "templateExact": false,
+  "plateau": {
+   "x": 1.3,
+   "y": 3.08,
+   "w": 69.30000000000001,
+   "h": 41.82,
+   "r": 13.3824
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 14.37,
+    "y": 14.37,
+    "d": 16.58
+   },
+   {
+    "type": "lens",
+    "x": 14.37,
+    "y": 33.61,
+    "d": 16.58
+   },
+   {
+    "type": "lens",
+    "x": 32.49,
+    "y": 23.99,
+    "d": 16.58
+   },
+   {
+    "type": "flash",
+    "x": 58.03,
+    "y": 13.82,
+    "d": 6.9
+   },
+   {
+    "type": "mic",
+    "x": 58.03,
+    "y": 23.99,
+    "d": 1.15
+   },
+   {
+    "type": "sensor",
+    "x": 58.03,
+    "y": 34.16,
+    "d": 6.9
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 5.279999999999999,
+    "y": 5.279999999999999,
+    "w": 61.120000000000005,
+    "h": 37.419999999999995,
+    "r": 9.09
+   }
+  ],
+  "colors": [
+   {
+    "name": "Burgundy",
+    "hex": "#6f4149",
+    "swatchApple": "#4d1821",
+    "back": "#48292f",
+    "plateau": "#6f4149",
+    "frame": "#6f4149",
+    "fit": {
+     "plateau": "#6b4047"
+    }
+   },
+   {
+    "name": "Glacier",
+    "hex": "#c4d0e0",
+    "swatchApple": "#e8f2ff",
+    "back": "#a6b2c3",
+    "plateau": "#c4d0e0",
+    "frame": "#c4d0e0",
+    "fit": {
+     "plateau": "#c4d0df"
+    }
+   },
+   {
+    "name": "Silver",
+    "hex": "#ededeb",
+    "swatchApple": "#f7f7f7",
+    "back": "#d9d9d9",
+    "plateau": "#ededeb",
+    "frame": "#ededeb",
+    "fit": {
+     "plateau": "#f4f4f2"
+    }
+   },
+   {
+    "name": "Black",
+    "hex": "#333335",
+    "swatchApple": "#3c3c3c",
+    "back": "#1f1f21",
+    "plateau": "#333335",
+    "frame": "#333335",
+    "fit": {
+     "plateau": "#323233"
+    }
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "alu-unibody",
+   "back": "matte",
+   "plateau": "metal"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 29.83,
+    "a1": 38.73,
+    "bumps": [
+     [
+      30.83,
+      37.73
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 45.68,
+    "a1": 65.38,
+    "bumps": [
+     [
+      46.68,
+      64.38
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "camctl",
+    "a0": 88.85,
+    "a1": 107.95,
+    "bumps": [
+     [
+      89.85,
+      106.95
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 13.95,
+    "a1": 58.0,
+    "port": {
+     "c": 35.98,
+     "w": 8.6,
+     "h": 2.9
+    },
+    "grille": [
+     15.45,
+     56.5
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 41.83,
+    "a1": 69.23,
+    "bumps": [
+     [
+      42.83,
+      54.03
+     ],
+     [
+      57.03,
+      68.23
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "18-pro-max",
+  "name": "iPhone 18 Pro Max",
+  "W": 78.0,
+  "H": 163.4,
+  "D": 8.75,
+  "corner": 19.43,
+  "n": 3.0,
+  "area": [
+   106,
+   188
+  ],
+  "case": [
+   82.04,
+   166.37
+  ],
+  "templateExact": false,
+  "plateau": {
+   "x": 1.3,
+   "y": 3.08,
+   "w": 75.4,
+   "h": 41.82,
+   "r": 13.3824
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 14.37,
+    "y": 14.37,
+    "d": 16.58
+   },
+   {
+    "type": "lens",
+    "x": 14.37,
+    "y": 33.61,
+    "d": 16.58
+   },
+   {
+    "type": "lens",
+    "x": 32.49,
+    "y": 23.99,
+    "d": 16.58
+   },
+   {
+    "type": "flash",
+    "x": 64.16,
+    "y": 13.82,
+    "d": 6.9
+   },
+   {
+    "type": "mic",
+    "x": 64.16,
+    "y": 23.99,
+    "d": 1.15
+   },
+   {
+    "type": "sensor",
+    "x": 64.16,
+    "y": 34.16,
+    "d": 6.9
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 5.279999999999999,
+    "y": 5.279999999999999,
+    "w": 67.22,
+    "h": 37.419999999999995,
+    "r": 9.09
+   }
+  ],
+  "colors": [
+   {
+    "name": "Burgundy",
+    "hex": "#6b3d45",
+    "swatchApple": "#4d1821",
+    "back": "#492a30",
+    "plateau": "#6b3d45",
+    "frame": "#6b3d45",
+    "fit": {
+     "plateau": "#643940"
+    }
+   },
+   {
+    "name": "Glacier",
+    "hex": "#c2cddf",
+    "swatchApple": "#e8f2ff",
+    "back": "#a4b2c4",
+    "plateau": "#c2cddf",
+    "frame": "#c2cddf",
+    "fit": {
+     "plateau": "#bec9da"
+    }
+   },
+   {
+    "name": "Silver",
+    "hex": "#ececea",
+    "swatchApple": "#f7f7f7",
+    "back": "#d9d9d9",
+    "plateau": "#ececea",
+    "frame": "#ececea",
+    "fit": {
+     "plateau": "#ededeb"
+    }
+   },
+   {
+    "name": "Black",
+    "hex": "#303032",
+    "swatchApple": "#3c3c3c",
+    "back": "#1e1e20",
+    "plateau": "#303032",
+    "frame": "#303032",
+    "fit": {
+     "plateau": "#2b2b2d"
+    }
+   }
+  ],
+  "colorSource": "sampled from apple.com compare-page product photos (back glass, camera plateau)",
+  "finish": {
+   "frame": "alu-unibody",
+   "back": "matte",
+   "plateau": "metal"
+  },
+  "sides": [
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 29.83,
+    "a1": 38.73,
+    "bumps": [
+     [
+      30.83,
+      37.73
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 45.68,
+    "a1": 65.38,
+    "bumps": [
+     [
+      46.68,
+      64.38
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "camctl",
+    "a0": 102.27,
+    "a1": 121.37,
+    "bumps": [
+     [
+      103.27,
+      120.37
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 13.92,
+    "a1": 64.1,
+    "port": {
+     "c": 39.01,
+     "w": 8.6,
+     "h": 2.9
+    },
+    "grille": [
+     15.42,
+     62.6
+    ],
+    "mic_only": false
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 41.83,
+    "a1": 69.23,
+    "bumps": [
+     [
+      42.83,
+      54.03
+     ],
+     [
+      57.03,
+      68.23
+     ]
+    ]
+   }
+  ],
+  "sidesSource": "Apple dimensional drawings (Buttons & ports sheet)"
+ },
+ {
+  "id": "nothing-4a-pro",
+  "name": "Nothing Phone (4a) Pro",
+  "W": 76.62,
+  "H": 163.66,
+  "D": 7.95,
+  "corner": 13.0,
+  "n": 2.33,
+  "area": [
+   106,
+   188
+  ],
+  "case": [
+   80.66,
+   166.63
+  ],
+  "templateExact": false,
+  "plateau": {
+   "x": 3.8,
+   "y": 3.71,
+   "w": 69.07,
+   "h": 50.43,
+   "r": 14.3
+  },
+  "lenses": [
+   {
+    "type": "lens",
+    "x": 13.6,
+    "y": 13.6,
+    "d": 13.5
+   },
+   {
+    "type": "lens",
+    "x": 13.6,
+    "y": 33.0,
+    "d": 13.5
+   },
+   {
+    "type": "glyph",
+    "x": 50.6,
+    "y": 17.5,
+    "d": 26.0
+   },
+   {
+    "type": "flash",
+    "x": 24.0,
+    "y": 13.6,
+    "d": 3.5
+   }
+  ],
+  "holes": [
+   {
+    "kind": "rr",
+    "x": 3.3,
+    "y": 3.21,
+    "w": 70.07,
+    "h": 51.43,
+    "r": 14.8
+   }
+  ],
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "#24282c",
+    "back": "#24282c",
+    "plateau": "#282c34",
+    "frame": "#24282c",
+    "swatchOld": "#1d1d1f",
+    "fit": {
+     "back": "#313538",
+     "plateau": "#21252d"
+    },
+    "tex": "tex/nothing-4a-pro/black.jpg"
+   },
+   {
+    "name": "White",
+    "hex": "#cecece",
+    "back": "#cecece",
+    "plateau": "#c6c6ce",
+    "frame": "#cecece",
+    "swatchOld": "#ecebe8",
+    "fit": {
+     "back": "#cdcdcd",
+     "plateau": "#bfbfc7"
+    },
+    "tex": "tex/nothing-4a-pro/white.jpg"
+   },
+   {
+    "name": "Pink",
+    "hex": "#e3d7df",
+    "back": "#e3d7df",
+    "plateau": "#bec3c7",
+    "frame": "#e3d7df",
+    "fit": {
+     "back": "#e1d6dd",
+     "plateau": "#b7bcc0"
+    },
+    "tex": "tex/nothing-4a-pro/pink.jpg"
+   }
+  ],
+  "colorSource": "sampled from nothing.tech product photos (Phone-4a-Pro-<colour>.png)",
+  "finish": {
+   "frame": "alu",
+   "back": "matte",
+   "plateau": "metal"
+  },
+  "sides": [
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 44.6,
+    "a1": 68.4,
+    "bumps": [
+     [
+      45.6,
+      55.6
+     ],
+     [
+      57.4,
+      67.4
+     ]
+    ]
+   },
+   {
+    "e": "L",
+    "k": "btn",
+    "a0": 74.2,
+    "a1": 86.2,
+    "bumps": [
+     [
+      75.2,
+      85.2
+     ]
+    ]
+   },
+   {
+    "e": "R",
+    "k": "btn",
+    "a0": 44.9,
+    "a1": 56.3,
+    "bumps": [
+     [
+      45.9,
+      55.3
+     ]
+    ]
+   },
+   {
+    "e": "B",
+    "k": "port",
+    "a0": 18.31,
+    "a1": 58.31,
+    "port": {
+     "c": 38.31,
+     "w": 8.6,
+     "h": 2.9
+    },
+    "grille": [
+     19.81,
+     56.81
+    ],
+    "mic_only": false
+   }
+  ],
+  "sidesSource": "measured from Nothing's official render (buttons +-0.5 mm); bottom port/grille estimated"
+ }
+]
